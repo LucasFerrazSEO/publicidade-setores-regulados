@@ -1,0 +1,1870 @@
+{
+  "checked": "2026-12-18",
+  "topics": {
+    "testimonials": {"en": "Testimonials", "pt": "Depoimentos", "es": "Testimonios"},
+    "before_after": {"en": "Before and after", "pt": "Antes e depois", "es": "Antes y después"},
+    "prices": {"en": "Prices and promotions", "pt": "Preço e promoção", "es": "Precio y promociones"},
+    "guarantee": {"en": "Promise of results", "pt": "Promessa de resultado", "es": "Promesa de resultados"},
+    "paid_ads": {"en": "Paid ads and social media", "pt": "Anúncio pago e redes", "es": "Anuncios pagos y redes"},
+    "reviews": {"en": "Online reviews", "pt": "Avaliações online", "es": "Reseñas en línea"},
+    "content": {"en": "Website and content", "pt": "Site e conteúdo", "es": "Sitio y contenido"},
+    "disclosures": {"en": "Mandatory warnings", "pt": "Advertências obrigatórias", "es": "Advertencias obligatorias"}
+  },
+  "sectors": [
+    {
+      "id": "conar",
+      "name": {"en": "CONAR: general code", "pt": "CONAR: código geral", "es": "CONAR: código general"},
+      "regulator": "CONAR",
+      "kind": "self",
+      "covers": {
+        "en": "Every advertisement in any medium, under the private self-regulation code applied by CONAR's Ethics Council. It is not law and has no state sanction.",
+        "pt": "Todo anúncio, em qualquer meio, pelo código de autorregulação privada aplicado pelo Conselho de Ética do CONAR. Não é lei e não tem sanção estatal.",
+        "es": "Todo anuncio, en cualquier medio, según el código de autorregulación privada que aplica el Consejo de Ética del CONAR. No es ley y no tiene sanción estatal."
+      },
+      "norms": [
+        {
+          "title": "Código Brasileiro de Autorregulamentação Publicitária (CBAP), arts. 27, 28, 30 e 32 e Anexo Q",
+          "url": "https://www.conar.org.br/codigos?section=codigo",
+          "scope": {
+            "en": "the Brazilian Advertising Self-Regulation Code, read on CONAR's code page on 2026-12-18 (true presentation, advertising identification, comparative advertising and Annex Q on testimonials). The edition number was not confirmed.",
+            "pt": "o Código Brasileiro de Autorregulamentação Publicitária, lido na página do código no site do CONAR em 2026-12-18 (apresentação verdadeira, identificação publicitária, propaganda comparativa e Anexo Q sobre testemunhais). O número da edição não foi confirmado.",
+            "es": "el Código Brasileño de Autorregulación Publicitaria, leído en la página del código en el sitio del CONAR el 2026-12-18 (presentación verdadera, identificación publicitaria, publicidad comparativa y Anexo Q sobre testimoniales). El número de la edición no se confirmó."
+          }
+        }
+      ],
+      "rules": {
+        "testimonials": {
+          "status": "conditional",
+          "ref": "CBAP art. 27 §9º; Anexo Q",
+          "note": {
+            "en": "Only personal, genuine testimonials tied to the experience of the person, always verifiable. A model without personalization is an advertising license and cannot pass as a testimonial. A consumer appears with real name and surname when identified, an employee or professional model cannot pose as a consumer, and the advertiser needs written authorization before publishing and must prove the testimonial when asked (Annex Q items 5 and 6).",
+            "pt": "Só depoimentos personalizados e genuínos, ligados à experiência de quem depõe e sempre comprováveis. Modelo sem personalização é licença publicitária e não pode passar por testemunhal. O consumidor aparece com nome e sobrenome verdadeiros quando identificado, empregado ou modelo profissional não se passa por consumidor, e o anunciante precisa de autorização escrita antes de veicular e deve comprovar o testemunhal quando solicitado (Anexo Q, itens 5 e 6).",
+            "es": "Solo testimonios personalizados y genuinos, ligados a la experiencia de quien declara y siempre comprobables. Un modelo sin personalización es licencia publicitaria y no puede pasar por testimonial. El consumidor aparece con nombre y apellido verdaderos cuando se lo identifica, un empleado o modelo profesional no se hace pasar por consumidor, y el anunciante necesita autorización escrita antes de publicar y debe comprobar el testimonial cuando se lo pidan (Anexo Q, ítems 5 y 6)."
+          }
+        },
+        "before_after": {
+          "status": "silent",
+          "ref": "CBAP art. 27 §§1º e 2º (leitura)",
+          "note": {
+            "en": "The code does not name before and after images. This list's reading: an image of a result is a claim about an objective fact, so it must be provable (§1º) and cannot mislead by implication, omission, exaggeration or ambiguity (§2º).",
+            "pt": "O código não fala de antes e depois pelo nome. Leitura desta lista: imagem de resultado é alegação sobre fato objetivo, então precisa ser comprovável (§1º) e não pode enganar por implicação, omissão, exagero ou ambiguidade (§2º).",
+            "es": "El código no menciona el antes y después por su nombre. Lectura de esta lista: una imagen de resultado es una afirmación sobre un hecho objetivo, así que debe ser comprobable (§1º) y no puede engañar por implicación, omisión, exageración o ambigüedad (§2º)."
+          }
+        },
+        "prices": {
+          "status": "conditional",
+          "ref": "CBAP art. 27 §§3º, 4º e 5º",
+          "note": {
+            "en": "The ad must be clear about the total price, a claimed price cut must be provable with a document of the previous price, and credit offers show down payment, installments and fees. Free only when there is no cost at all to the consumer, with shipping, tax or other expenses made clear. Direct from the factory, wholesale price and no down payment only when provable.",
+            "pt": "O anúncio deve ser claro quanto ao preço total, a redução de preço alegada deve ser comprovável com documento do preço anterior, e a oferta a crédito mostra entrada, prestações e taxas. Grátis só quando não houver nenhum custo para o consumidor, com frete, imposto ou despesa esclarecidos. Direto do fabricante, preço de atacado e sem entrada só se comprováveis.",
+            "es": "El anuncio debe ser claro sobre el precio total, una rebaja anunciada debe poder probarse con un documento del precio anterior, y la oferta a crédito muestra entrada, cuotas y tasas. Gratis solo cuando no haya ningún costo para el consumidor, con envío, impuestos u otros gastos aclarados. Directo de fábrica, precio mayorista y sin entrada solo si son comprobables."
+          }
+        },
+        "guarantee": {
+          "status": "conditional",
+          "ref": "CBAP art. 27 §§1º, 7º e 8º",
+          "note": {
+            "en": "Descriptions, claims and comparisons about objective facts must be provable, and the advertiser and the agency provide proof when asked. No survey or statistic without an identifiable, responsible source, and only pertinent, defensible scientific information, clear to lay readers.",
+            "pt": "Descrições, alegações e comparações sobre fatos ou dados objetivos devem ser comprováveis, e anunciante e agência fornecem a comprovação quando solicitada. Nada de pesquisa ou estatística sem fonte identificável e responsável, e só informação científica pertinente e defensável, clara para leigos.",
+            "es": "Las descripciones, afirmaciones y comparaciones sobre hechos o datos objetivos deben ser comprobables, y anunciante y agencia aportan la prueba cuando se la piden. Nada de encuestas o estadísticas sin fuente identificable y responsable, y solo información científica pertinente y defendible, clara para legos."
+          }
+        },
+        "paid_ads": {
+          "status": "conditional",
+          "ref": "CBAP art. 28",
+          "note": {
+            "en": "Advertising must be clearly distinguishable as such, whatever its form or medium, which covers boosted posts and creator content. CONAR publishes a guide on influencer marketing, whose text was not read for this version.",
+            "pt": "O anúncio deve ser claramente distinguido como tal, seja qual for a forma ou o meio, o que alcança post impulsionado e conteúdo de criador. O CONAR publica um guia de publicidade por influenciadores, cujo texto não foi lido nesta versão.",
+            "es": "El anuncio debe distinguirse claramente como tal, cualquiera que sea su forma o medio, lo que alcanza publicaciones impulsadas y contenido de creadores. El CONAR publica una guía de publicidad con influenciadores, cuyo texto no se leyó en esta versión."
+          }
+        },
+        "reviews": {
+          "status": "silent",
+          "ref": "Anexo Q (leitura)",
+          "note": {
+            "en": "The code does not deal with online reviews. This list's reading: a customer review republished by the advertiser works as a consumer testimonial and follows Annex Q (real identity, personal experience, proof and authorization).",
+            "pt": "O código não trata de avaliação online. Leitura desta lista: avaliação de cliente republicada pelo anunciante funciona como testemunhal de consumidor e segue o Anexo Q (identidade real, experiência pessoal, comprovação e autorização).",
+            "es": "El código no trata de las reseñas en línea. Lectura de esta lista: una reseña de cliente republicada por el anunciante funciona como testimonial de consumidor y sigue el Anexo Q (identidad real, experiencia personal, prueba y autorización)."
+          }
+        },
+        "content": {
+          "status": "conditional",
+          "ref": "CBAP arts. 28 e 30",
+          "note": {
+            "en": "A journalistic piece (report, article, note, caption) published for payment must be identified so it can be told apart from editorial content. Sponsored posts and paid articles on third-party sites fall here.",
+            "pt": "Peça jornalística (reportagem, artigo, nota, texto-legenda) veiculada mediante pagamento deve ser identificada para se distinguir das matérias editoriais. Post patrocinado e artigo pago em site de terceiro entram aqui.",
+            "es": "Una pieza periodística (reportaje, artículo, nota, pie de foto) publicada mediante pago debe identificarse para distinguirse del contenido editorial. Las publicaciones patrocinadas y los artículos pagos en sitios de terceros entran aquí."
+          }
+        },
+        "disclosures": {
+          "status": "required",
+          "ref": "CBAP arts. 28 e 30",
+          "note": {
+            "en": "The required item in every piece is the advertising identification. Sector warnings (alcohol, medicines, betting and others) are in the annexes, and only Annexes P and Q were read for this list.",
+            "pt": "O item obrigatório em toda peça é a identificação publicitária. As advertências de cada setor (bebida, medicamento, apostas e outros) estão nos anexos, e só os Anexos P e Q foram lidos para esta lista.",
+            "es": "El ítem obligatorio en toda pieza es la identificación publicitaria. Las advertencias de cada sector (bebidas, medicamentos, apuestas y otros) están en los anexos, y solo los Anexos P y Q se leyeron para esta lista."
+          }
+        }
+      },
+      "seo_notes": [
+        {
+          "en": "Paid guest posts, sponsored articles and creator posts must be identified as advertising (arts. 28 and 30). Mark the label where it is visible to the reader.",
+          "pt": "Guest post pago, artigo patrocinado e post de criador devem ser identificados como publicidade (arts. 28 e 30). Coloque a identificação onde o leitor vê.",
+          "es": "Los guest posts pagos, los artículos patrocinados y las publicaciones de creadores deben identificarse como publicidad (arts. 28 y 30). Ponga la identificación donde el lector la vea."
+        },
+        {
+          "en": "Testimonial blocks on the site: keep the written authorization and a way to prove each testimonial, and never use a model or employee as a customer (Annex Q).",
+          "pt": "Bloco de depoimentos no site: guarde a autorização escrita e uma forma de comprovar cada depoimento, e nunca use modelo ou funcionário como cliente (Anexo Q).",
+          "es": "Bloques de testimonios en el sitio: guarde la autorización escrita y una forma de probar cada testimonio, y nunca use a un modelo o empleado como cliente (Anexo Q)."
+        },
+        {
+          "en": "Offers in ads and in Google Business Profile posts: free only with no cost at all, and a crossed-out price needs a record of the previous price (art. 27 §§3º and 4º).",
+          "pt": "Ofertas em anúncio e em postagem do Perfil da Empresa no Google: grátis só sem nenhum custo, e preço riscado precisa de registro do preço anterior (art. 27 §§3º e 4º).",
+          "es": "Ofertas en anuncios y en publicaciones del Perfil de Empresa de Google: gratis solo sin ningún costo, y un precio tachado necesita un registro del precio anterior (art. 27 §§3º y 4º)."
+        },
+        {
+          "en": "Statistics in content and on landing pages need an identifiable source, which also makes the page easier to cite (art. 27 §7º).",
+          "pt": "Estatística em conteúdo e em página de destino precisa de fonte identificável, o que também deixa a página mais fácil de citar (art. 27 §7º).",
+          "es": "Las estadísticas en el contenido y en las páginas de destino necesitan una fuente identificable, lo que además facilita citar la página (art. 27 §7º)."
+        }
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "anvisa-medicamentos",
+      "name": {"en": "ANVISA: medicines", "pt": "ANVISA: medicamentos", "es": "ANVISA: medicamentos"},
+      "regulator": "ANVISA",
+      "kind": "law",
+      "covers": {
+        "en": "Advertising of prescription and over-the-counter medicines in any medium, by industry, pharmacies and anyone who promotes them.",
+        "pt": "Propaganda de medicamentos sob prescrição e isentos de prescrição em qualquer meio, feita pela indústria, por farmácias e por quem os divulga.",
+        "es": "Publicidad de medicamentos con receta y de venta libre en cualquier medio, hecha por la industria, las farmacias y quien los promueva."
+      },
+      "norms": [
+        {
+          "title": "Resolução-RDC 96/2008 (com a RDC 23/2009)",
+          "url": "https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2008/rdc0096_17_12_2008.html",
+          "scope": {
+            "en": "Anvisa rule on advertising and promotion of medicines, of 17 December 2008, amended by RDC 23/2009. In force. Anvisa opened a revision process on 5 August 2026, and the rule stays in force during it. The STJ First Panel (REsp 2.035.645, news of 26 August 2024) held provisions that go beyond federal law to be illegal, and ADI 7.788 at the STF discusses its validity.",
+            "pt": "norma da Anvisa sobre propaganda e promoção comercial de medicamentos, de 17/12/2008, alterada pela RDC 23/2009. Em vigor. A Anvisa abriu processo de revisão em 05/08/2026, e a norma segue valendo durante ele. A 1ª Turma do STJ (REsp 2.035.645, notícia de 26/08/2024) considerou ilegais dispositivos que vão além da lei federal, e a ADI 7.788 no STF discute sua validade.",
+            "es": "norma de la Anvisa sobre publicidad y promoción comercial de medicamentos, del 17/12/2008, modificada por la RDC 23/2009. Vigente. La Anvisa abrió un proceso de revisión el 05/08/2026, y la norma sigue vigente durante él. La 1ª Sala del STJ (REsp 2.035.645, noticia del 26/08/2024) consideró ilegales disposiciones que van más allá de la ley federal, y la ADI 7.788 en el STF discute su validez."
+          }
+        },
+        {
+          "title": "Resolução-RDC 23/2009",
+          "url": "https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2009/rdc0023_20_05_2009.html",
+          "scope": {
+            "en": "of 20 May 2009, amends articles of RDC 96/2008 and is part of the consolidated text.",
+            "pt": "de 20/05/2009, altera artigos da RDC 96/2008 e faz parte do texto consolidado.",
+            "es": "del 20/05/2009, modifica artículos de la RDC 96/2008 y forma parte del texto consolidado."
+          }
+        },
+        {
+          "title": "Lei 9.294/1996, art. 7º",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9294.htm",
+          "scope": {
+            "en": "federal law on advertising of medicines and therapies, of 15 July 1996, in force. Article 7 read in full on Planalto on 2026-12-18.",
+            "pt": "lei federal sobre propaganda de medicamentos e terapias, de 15/07/1996, em vigor. Art. 7º lido na íntegra no Planalto em 2026-12-18.",
+            "es": "ley federal sobre publicidad de medicamentos y terapias, del 15/07/1996, vigente. Art. 7º leído completo en Planalto el 2026-12-18."
+          }
+        },
+        {
+          "title": "Lei 6.360/1976, arts. 58 e 59",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6360.htm",
+          "scope": {
+            "en": "sanitary surveillance law, of 23 September 1976, in force. Advertising only after authorization as set in regulation, prescription products restricted to publications for physicians, dentists and pharmacists, and no misleading indications. Read on Planalto on 2026-12-18.",
+            "pt": "lei de vigilância sanitária, de 23/09/1976, em vigor. Propaganda só após autorização conforme regulamento, produto sob prescrição restrito a publicações para médicos, dentistas e farmacêuticos, e nada que induza a erro. Lida no Planalto em 2026-12-18.",
+            "es": "ley de vigilancia sanitaria, del 23/09/1976, vigente. Publicidad solo tras autorización según reglamento, productos con receta restringidos a publicaciones para médicos, dentistas y farmacéuticos, y nada que induzca a error. Leída en Planalto el 2026-12-18."
+          }
+        }
+      ],
+      "rules": {
+        "testimonials": {
+          "status": "conditional",
+          "ref": "RDC 96 arts. 21 e 26 III; Lei 9.294 art. 7º §2º",
+          "note": {
+            "en": "For over-the-counter medicines, the name, image or voice of a lay person recognizable as a celebrity who claims to use or recommends the medicine is forbidden (art. 26 III). A health professional shown as support needs name and council registration (art. 21). The law forbids testimonials from professionals who are not legally qualified to give them (art. 7º §2º).",
+            "pt": "Em medicamento isento de prescrição, é vedado nome, imagem ou voz de pessoa leiga reconhecível como celebridade que afirme usar ou recomende o medicamento (art. 26 III). Profissional de saúde mostrado como respaldo precisa de nome e número de inscrição no conselho (art. 21). A lei veda depoimento de profissional que não seja legalmente qualificado para fazê-lo (art. 7º §2º).",
+            "es": "En medicamentos de venta libre, está prohibido el nombre, la imagen o la voz de una persona lega reconocible como celebridad que afirme usar o recomiende el medicamento (art. 26 III). El profesional de salud mostrado como respaldo necesita nombre y número de inscripción en el consejo (art. 21). La ley prohíbe testimonios de profesionales que no estén legalmente calificados para darlos (art. 7º §2º)."
+          }
+        },
+        "before_after": {
+          "status": "conditional",
+          "ref": "RDC 96 arts. 8º III e XI, 14 e 26 V e VI",
+          "note": {
+            "en": "No literal ban on before and after. For over-the-counter medicines, linking use to physical, intellectual, emotional or sexual performance or to beauty is forbidden unless the property is approved, and so is showing body changes caused by disease in an abusive, misleading or frightening way. The rule on images of people using the medicine (art. 8º III) is one of the points the STJ news describes as illegal (this list's reading of the numbering).",
+            "pt": "Não há vedação literal a antes e depois. Em isento de prescrição, é vedado relacionar o uso a desempenho físico, intelectual, emocional ou sexual ou à beleza, salvo propriedade aprovada, e representar de forma abusiva, enganosa ou assustadora alterações do corpo causadas por doença. A regra sobre imagem de pessoas usando o medicamento (art. 8º III) é um dos pontos que a notícia do STJ aponta como ilegal (leitura desta lista sobre a numeração).",
+            "es": "No hay prohibición literal del antes y después. En los de venta libre, está prohibido relacionar el uso con el desempeño físico, intelectual, emocional o sexual o con la belleza, salvo propiedad aprobada, y representar de forma abusiva, engañosa o atemorizante los cambios del cuerpo causados por enfermedades. La regla sobre imágenes de personas usando el medicamento (art. 8º III) es uno de los puntos que la noticia del STJ señala como ilegal (lectura de esta lista sobre la numeración)."
+          }
+        },
+        "prices": {
+          "status": "conditional",
+          "ref": "RDC 96 arts. 5º, 10, 11 §4º, 18 e 33 §3º",
+          "note": {
+            "en": "No gifts, benefits or advantages to the general public (art. 5º). A discount in percent or a promotional price must also show the full price (art. 11 §4º). Loyalty programs cannot score, exchange or raffle medicines (art. 10), and free samples of over-the-counter medicines are forbidden (art. 33 §3º). Price lists follow art. 18.",
+            "pt": "Nada de brinde, benefício ou vantagem ao público em geral (art. 5º). Desconto em percentual ou preço promocional exige mostrar também o preço integral (art. 11 §4º). Programa de fidelidade não pode pontuar, trocar ou sortear medicamento (art. 10), e amostra grátis de isento de prescrição é vedada (art. 33 §3º). Lista de preços segue o art. 18.",
+            "es": "Nada de regalos, beneficios o ventajas al público en general (art. 5º). Un descuento en porcentaje o un precio promocional exige mostrar también el precio completo (art. 11 §4º). Los programas de fidelidad no pueden puntuar, canjear ni sortear medicamentos (art. 10), y las muestras gratis de venta libre están prohibidas (art. 33 §3º). Las listas de precios siguen el art. 18."
+          }
+        },
+        "guarantee": {
+          "status": "conditional",
+          "ref": "RDC 96 arts. 7º, 9º III e IV e 26 I e II; Lei 9.294 art. 7º §2º",
+          "note": {
+            "en": "Claims must be scientifically proven (art. 7º), and the law forbids claims that cannot be scientifically proven (art. 7º §2º). Safe, effective and quality only with a justification taken from a referenced study, and absolute terms only if faithfully quoted from one. Over-the-counter ads cannot say clinically demonstrated or scientifically proven, nor suggest that a doctor's visit is unnecessary.",
+            "pt": "As informações devem ser comprovadas cientificamente (art. 7º), e a lei veda afirmação que não seja passível de comprovação científica (art. 7º §2º). Seguro, eficaz e qualidade só com justificativa extraída de estudo referenciado, e termos absolutos só se reproduzidos fielmente dele. Propaganda de isento de prescrição não pode dizer demonstrado em ensaios clínicos ou comprovado cientificamente, nem sugerir que a consulta ao médico é dispensável.",
+            "es": "Las informaciones deben estar comprobadas científicamente (art. 7º), y la ley prohíbe afirmaciones que no puedan comprobarse científicamente (art. 7º §2º). Seguro, eficaz y calidad solo con justificación tomada de un estudio referenciado, y términos absolutos solo si se reproducen fielmente de él. La publicidad de venta libre no puede decir demostrado en ensayos clínicos o comprobado científicamente, ni sugerir que la consulta médica es innecesaria."
+          }
+        },
+        "paid_ads": {
+          "status": "conditional",
+          "ref": "Lei 9.294 art. 7º caput e §1º; Lei 6.360 art. 58 §1º; RDC 96 arts. 4º, 8º VII, 27 e 29",
+          "note": {
+            "en": "Prescription medicines: advertising only in publications for health professionals, and on the internet only in a restricted, registered area. Over-the-counter medicines may be advertised in the media with warnings. Imperatives such as take, use or try are forbidden (art. 8º VII), and so is undeclared advertising in editorial space (art. 4º). The RDC has no specific rule on influencers.",
+            "pt": "Medicamento sob prescrição: propaganda só em publicações para profissionais de saúde e, na internet, só em área restrita e cadastrada. Isento de prescrição pode ser anunciado na mídia com advertências. São vedados imperativos como tome, use e experimente (art. 8º VII) e a publicidade não declarada em espaço editorial (art. 4º). A RDC não tem regra específica sobre influenciador.",
+            "es": "Medicamentos con receta: publicidad solo en publicaciones para profesionales de salud y, en internet, solo en un área restringida y con registro. Los de venta libre pueden anunciarse en los medios con advertencias. Están prohibidos los imperativos como tome, use y pruebe (art. 8º VII) y la publicidad no declarada en espacios editoriales (art. 4º). La RDC no tiene una regla específica sobre influenciadores."
+          }
+        },
+        "reviews": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "RDC 96 does not mention online reviews. This list's reading: a review republished by the advertiser to promote a medicine is advertising and follows arts. 3º, 7º, 8º and 26.",
+            "pt": "A RDC 96 não menciona avaliação online. Leitura desta lista: avaliação republicada pelo anunciante para promover medicamento é propaganda e segue os arts. 3º, 7º, 8º e 26.",
+            "es": "La RDC 96 no menciona las reseñas en línea. Lectura de esta lista: una reseña republicada por el anunciante para promover un medicamento es publicidad y sigue los arts. 3º, 7º, 8º y 26."
+          }
+        },
+        "content": {
+          "status": "conditional",
+          "ref": "RDC 96 arts. 2º, 4º, 8º II e 29 parágrafo único",
+          "note": {
+            "en": "Indirect advertising, including mentioning a treatment for a specific condition to promote a product, is forbidden (art. 4º), and so is suggesting self-diagnosis (art. 8º II). A package leaflet of a prescription medicine published openly must reproduce the approved text without advertising arguments. This list's reading: educational content with no brand and no push to consume falls outside the concept of advertising.",
+            "pt": "Propaganda indireta, inclusive citar tratamento para condição específica para promover produto, é vedada (art. 4º), assim como sugerir diagnóstico ao público (art. 8º II). Bula de medicamento sob prescrição publicada em área aberta deve reproduzir a aprovada, sem argumento publicitário. Leitura desta lista: conteúdo educativo sem marca e sem indução de consumo fica fora do conceito de propaganda.",
+            "es": "La publicidad indirecta, incluso citar un tratamiento para una condición específica para promover un producto, está prohibida (art. 4º), así como sugerir diagnósticos al público (art. 8º II). El prospecto de un medicamento con receta publicado en un área abierta debe reproducir el aprobado, sin argumentos publicitarios. Lectura de esta lista: el contenido educativo sin marca y sin inducción al consumo queda fuera del concepto de publicidad."
+          }
+        },
+        "disclosures": {
+          "status": "required",
+          "ref": "Lei 9.294 art. 7º §5º; RDC 96 arts. 22, 23 e 24 III",
+          "note": {
+            "en": "The law requires, in all medicine advertising, a warning that if symptoms persist a doctor should be consulted (art. 7º §5º). Over-the-counter pieces also carry trade name, active substance, registration number and the RDC warning, and on the internet the warning stays permanent and visible (art. 24 III). The sedation warning (art. 17) is among the points the STJ news describes as illegal.",
+            "pt": "A lei exige, em toda propaganda de medicamento, advertência de que, a persistirem os sintomas, o médico deverá ser consultado (art. 7º §5º). Peça de isento de prescrição também traz nome comercial, substância ativa, número de registro e a advertência da RDC, e na internet a advertência fica permanente e visível (art. 24 III). A advertência de sedação (art. 17) está entre os pontos que a notícia do STJ aponta como ilegais.",
+            "es": "La ley exige, en toda publicidad de medicamentos, la advertencia de que, si persisten los síntomas, se debe consultar al médico (art. 7º §5º). La pieza de venta libre lleva además nombre comercial, sustancia activa, número de registro y la advertencia de la RDC, y en internet la advertencia queda permanente y visible (art. 24 III). La advertencia de sedación (art. 17) está entre los puntos que la noticia del STJ señala como ilegales."
+          }
+        }
+      },
+      "seo_notes": [
+        {
+          "en": "A pharmacy or clinic site should not show the trade name, price or benefits of a prescription medicine in open pages, ads or the Business Profile (Lei 9.294 art. 7º; RDC 96 arts. 27 and 29).",
+          "pt": "Site de farmácia ou clínica não deve mostrar nome comercial, preço ou benefício de medicamento sob prescrição em página aberta, anúncio ou Perfil da Empresa (Lei 9.294 art. 7º; RDC 96 arts. 27 e 29).",
+          "es": "Un sitio de farmacia o clínica no debe mostrar nombre comercial, precio o beneficios de un medicamento con receta en páginas abiertas, anuncios o el Perfil de Empresa (Lei 9.294 art. 7º; RDC 96 arts. 27 y 29)."
+        },
+        {
+          "en": "Over-the-counter product pages and ads carry the warning of art. 7º §5º of the law and the items of RDC 96 art. 22, in a visible block (art. 24 III).",
+          "pt": "Página de produto e anúncio de isento de prescrição levam a advertência do art. 7º §5º da lei e os itens do art. 22 da RDC 96, em bloco visível (art. 24 III).",
+          "es": "Las páginas de producto y los anuncios de venta libre llevan la advertencia del art. 7º §5º de la ley y los ítems del art. 22 de la RDC 96, en un bloque visible (art. 24 III)."
+        },
+        {
+          "en": "Discounts show the full price next to the promotional one, and loyalty points never apply to medicines (RDC 96 arts. 10 and 11 §4º).",
+          "pt": "Desconto mostra o preço integral ao lado do promocional, e pontos de fidelidade nunca valem para medicamento (RDC 96 arts. 10 e 11 §4º).",
+          "es": "Los descuentos muestran el precio completo junto al promocional, y los puntos de fidelidad nunca se aplican a medicamentos (RDC 96 arts. 10 y 11 §4º)."
+        }
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "anvisa-produtos-para-saude",
+      "name": {"en": "ANVISA: medical devices", "pt": "ANVISA: produtos para saúde", "es": "ANVISA: productos para la salud"},
+      "regulator": "ANVISA",
+      "kind": "law",
+      "covers": {
+        "en": "Advertising of medical devices (equipment, materials and software as a medical device). There is no specific Anvisa advertising rule for them, so the general law applies.",
+        "pt": "Propaganda de produtos para saúde (equipamentos, materiais e software como dispositivo médico). Não há norma específica de propaganda da Anvisa para eles, então vale a lei geral.",
+        "es": "Publicidad de productos para la salud (equipos, materiales y software como dispositivo médico). No hay una norma específica de publicidad de la Anvisa para ellos, así que rige la ley general."
+      },
+      "norms": [
+        {
+          "title": "Lei 6.360/1976, arts. 58 e 59",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6360.htm",
+          "scope": {
+            "en": "sanitary surveillance law, in force. Advertising only after authorization as set in regulation, prescription products restricted to publications for physicians, dentists and pharmacists (art. 58 §1º), and no indication that leads to error or attributes characteristics the product does not have (art. 59). Read on Planalto on 2026-12-18.",
+            "pt": "lei de vigilância sanitária, em vigor. Propaganda só após autorização conforme regulamento, produto sob prescrição restrito a publicações para médicos, dentistas e farmacêuticos (art. 58 §1º), e nenhuma indicação que induza a erro ou atribua característica que o produto não tem (art. 59). Lida no Planalto em 2026-12-18.",
+            "es": "ley de vigilancia sanitaria, vigente. Publicidad solo tras autorización según reglamento, productos con receta restringidos a publicaciones para médicos, dentistas y farmacéuticos (art. 58 §1º), y ninguna indicación que induzca a error o atribuya características que el producto no tiene (art. 59). Leída en Planalto el 2026-12-18."
+          }
+        },
+        {
+          "title": "Decreto 8.077/2013, art. 15 §3º",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d8077.htm",
+          "scope": {
+            "en": "regulation of Lei 6.360, of 14 August 2013, in force. Advertising of products and brands in any medium is subject to sanitary surveillance and to Anvisa's specific rules. Read on Planalto on 2026-12-18.",
+            "pt": "regulamento da Lei 6.360, de 14/08/2013, em vigor. Propaganda e publicidade dos produtos e das marcas, por qualquer meio, ficam sujeitas à vigilância sanitária e à regulamentação específica da Anvisa. Lido no Planalto em 2026-12-18.",
+            "es": "reglamento de la Lei 6.360, del 14/08/2013, vigente. La publicidad de los productos y las marcas, en cualquier medio, está sujeta a la vigilancia sanitaria y a la reglamentación específica de la Anvisa. Leído en Planalto el 2026-12-18."
+          }
+        },
+        {
+          "title": "Manual para regularização de equipamento médico e SaMD (Anvisa, 2025), cap. III",
+          "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/produtos-para-a-saude/manuais/manual-regularizacao-gquip/@@download/file",
+          "scope": {
+            "en": "Anvisa guidance, not a norm. All communication about a device must strictly match the information submitted to Anvisa in the registration or notification.",
+            "pt": "orientação da Anvisa, não é norma. Toda comunicação do dispositivo deve guardar estrita concordância com as informações apresentadas à Anvisa no registro ou na notificação.",
+            "es": "orientación de la Anvisa, no es norma. Toda comunicación del dispositivo debe guardar estricta concordancia con la información presentada a la Anvisa en el registro o la notificación."
+          }
+        }
+      ],
+      "rules": {
+        "testimonials": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No device rule deals with testimonials. Lei 6.360 art. 59 (nothing misleading) and the match with the registration still apply to what the testimonial says.",
+            "pt": "Nenhuma regra de produto para saúde trata de depoimento. O art. 59 da Lei 6.360 (nada que induza a erro) e a concordância com o registro continuam valendo para o que o depoimento diz.",
+            "es": "Ninguna regla de productos para la salud trata de testimonios. El art. 59 de la Lei 6.360 (nada que induzca a error) y la concordancia con el registro siguen valiendo para lo que dice el testimonio."
+          }
+        },
+        "before_after": {
+          "status": "silent",
+          "ref": "Lei 6.360 art. 59 (leitura)",
+          "note": {
+            "en": "No specific rule. This list's reading: a result image cannot mislead or go beyond the indications registered or notified to Anvisa.",
+            "pt": "Sem regra específica. Leitura desta lista: imagem de resultado não pode induzir a erro nem ir além das indicações registradas ou notificadas à Anvisa.",
+            "es": "Sin regla específica. Lectura de esta lista: una imagen de resultado no puede inducir a error ni ir más allá de las indicaciones registradas o notificadas a la Anvisa."
+          }
+        },
+        "prices": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No rule on prices or promotions for medical devices in the texts read.",
+            "pt": "Nenhuma regra de preço ou promoção de produto para saúde nos textos lidos.",
+            "es": "Ninguna regla de precio o promoción de productos para la salud en los textos leídos."
+          }
+        },
+        "guarantee": {
+          "status": "conditional",
+          "ref": "Lei 6.360 art. 59; Decreto 8.077 art. 15 §3º",
+          "note": {
+            "en": "Claims of efficacy or performance must match the information submitted to Anvisa. The law forbids attributing purposes or characteristics the product does not have, and Anvisa guidance says advertising that contradicts the registration is subject to surveillance action.",
+            "pt": "Alegação de eficácia ou desempenho deve corresponder às informações apresentadas à Anvisa. A lei veda atribuir ao produto finalidade ou característica que ele não tem, e a orientação da Anvisa diz que propaganda que contrarie o registro fica sujeita à ação de vigilância.",
+            "es": "Las afirmaciones de eficacia o desempeño deben corresponder a la información presentada a la Anvisa. La ley prohíbe atribuir al producto finalidades o características que no tiene, y la orientación de la Anvisa dice que la publicidad que contradiga el registro queda sujeta a la acción de vigilancia."
+          }
+        },
+        "paid_ads": {
+          "status": "conditional",
+          "ref": "Lei 6.360 art. 58 caput e §1º",
+          "note": {
+            "en": "Advertising requires authorization as set in regulation (caput). A product sold under prescription is restricted to publications for physicians, dentists and pharmacists (§1º). Which devices count as sold under prescription was not defined in the texts read.",
+            "pt": "A propaganda depende de autorização conforme regulamento (caput). Produto com venda sujeita a prescrição fica restrito a publicações para médicos, dentistas e farmacêuticos (§1º). Quais dispositivos se enquadram como de venda sob prescrição não está definido nos textos lidos.",
+            "es": "La publicidad depende de autorización según reglamento (caput). Un producto de venta con receta queda restringido a publicaciones para médicos, dentistas y farmacéuticos (§1º). Qué dispositivos se consideran de venta con receta no está definido en los textos leídos."
+          }
+        },
+        "reviews": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No specific rule. This list's reading: a review republished by the advertiser becomes advertising and follows art. 59.",
+            "pt": "Sem regra específica. Leitura desta lista: avaliação republicada pelo anunciante vira propaganda e segue o art. 59.",
+            "es": "Sin regla específica. Lectura de esta lista: una reseña republicada por el anunciante pasa a ser publicidad y sigue el art. 59."
+          }
+        },
+        "content": {
+          "status": "conditional",
+          "ref": "Lei 6.360 art. 59; Manual Anvisa 2025 cap. III",
+          "note": {
+            "en": "Content that describes purpose, performance or indications must match the registration or notification.",
+            "pt": "Conteúdo que descreve finalidade, desempenho ou indicações precisa corresponder ao registro ou à notificação.",
+            "es": "El contenido que describe finalidad, desempeño o indicaciones debe corresponder al registro o a la notificación."
+          }
+        },
+        "disclosures": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No mandatory warning in device advertising was found in the texts read. Labeling requirements exist in a separate Anvisa rule, whose text was not opened.",
+            "pt": "Nenhuma advertência obrigatória em propaganda de dispositivo foi encontrada nos textos lidos. Exigências de rotulagem estão em norma própria da Anvisa, cujo texto não foi aberto.",
+            "es": "No se encontró ninguna advertencia obligatoria en la publicidad de dispositivos en los textos leídos. Las exigencias de rotulado están en una norma propia de la Anvisa, cuyo texto no se abrió."
+          }
+        }
+      },
+      "seo_notes": [
+        {
+          "en": "Before writing a device page, check purpose, indications and risk class in the Anvisa registration or notification, and do not go beyond them in title, H1, meta description or ads (Lei 6.360 art. 59).",
+          "pt": "Antes de escrever a página de um dispositivo, confira finalidade, indicações e classe de risco no registro ou na notificação da Anvisa, e não vá além deles em title, H1, meta description ou anúncio (Lei 6.360 art. 59).",
+          "es": "Antes de escribir la página de un dispositivo, verifique finalidad, indicaciones y clase de riesgo en el registro o la notificación de la Anvisa, y no vaya más allá de ellos en title, H1, meta description o anuncios (Lei 6.360 art. 59)."
+        },
+        {
+          "en": "Best, risk-free or a promised result without support in the registration can be read as misleading advertising (Lei 6.360 art. 59; Decreto 8.077 art. 15 §3º).",
+          "pt": "Melhor, sem risco ou resultado prometido sem respaldo no registro podem ser lidos como propaganda enganosa (Lei 6.360 art. 59; Decreto 8.077 art. 15 §3º).",
+          "es": "Mejor, sin riesgo o un resultado prometido sin respaldo en el registro pueden leerse como publicidad engañosa (Lei 6.360 art. 59; Decreto 8.077 art. 15 §3º)."
+        }
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "anvisa-cosmeticos",
+      "name": {"en": "ANVISA: cosmetics", "pt": "ANVISA: cosméticos", "es": "ANVISA: cosméticos"},
+      "regulator": "ANVISA",
+      "kind": "law",
+      "covers": {
+        "en": "Personal hygiene products, cosmetics and perfumes. The Anvisa rule regulates labeling and claims, and advertising follows the general law.",
+        "pt": "Produtos de higiene pessoal, cosméticos e perfumes. A norma da Anvisa regula rotulagem e alegações, e a propaganda segue a lei geral.",
+        "es": "Productos de higiene personal, cosméticos y perfumes. La norma de la Anvisa regula el rotulado y las afirmaciones, y la publicidad sigue la ley general."
+      },
+      "norms": [
+        {
+          "title": "Resolução-RDC 907/2024",
+          "url": "https://www.gov.br/anvisa/en/regulation-of-products/personal-hygiene-products-cosmetics-and-fragrances",
+          "scope": {
+            "en": "Anvisa rule on definition, classification, labeling and regularization of hygiene products, cosmetics and perfumes, of 19 September 2024, in force, replacing RDC 752/2022. The official full text did not open; article numbers come from an unofficial copy, and the link between the two RDCs is confirmed by Anvisa in Voto 78/2026.",
+            "pt": "norma da Anvisa sobre definição, classificação, rotulagem e regularização de produtos de higiene pessoal, cosméticos e perfumes, de 19/09/2024, em vigor, no lugar da RDC 752/2022. O texto oficial integral não abriu; a numeração dos artigos vem de cópia não oficial, e o vínculo entre as duas RDCs foi confirmado pela Anvisa no Voto 78/2026.",
+            "es": "norma de la Anvisa sobre definición, clasificación, rotulado y regularización de productos de higiene personal, cosméticos y perfumes, del 19/09/2024, vigente, en lugar de la RDC 752/2022. El texto oficial completo no se abrió; la numeración de los artículos viene de una copia no oficial, y el vínculo entre las dos RDC lo confirmó la Anvisa en el Voto 78/2026."
+          }
+        },
+        {
+          "title": "Voto 78/2026/SEI/DIRE3/ANVISA",
+          "url": "https://www.gov.br/anvisa/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria/votos/2026/rop-5.2026/3-5-5-2.pdf/@@display-file/file",
+          "scope": {
+            "en": "Anvisa decision of 2026 on a labeling appeal. It states that the ban on therapeutic claims from RDC 752/2022 is kept in RDC 907/2024 and treats a claim of relief from skin irritation as therapeutic.",
+            "pt": "decisão da Anvisa de 2026 em recurso de rotulagem. Afirma que a vedação a alegação terapêutica da RDC 752/2022 foi mantida na RDC 907/2024 e trata como terapêutica a alegação de alívio de irritação da pele.",
+            "es": "decisión de la Anvisa de 2026 en un recurso de rotulado. Afirma que la prohibición de afirmaciones terapéuticas de la RDC 752/2022 se mantuvo en la RDC 907/2024 y trata como terapéutica la afirmación de alivio de irritaciones de la piel."
+          }
+        },
+        {
+          "title": "Lei 6.360/1976, arts. 3º, 58 e 59",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6360.htm",
+          "scope": {
+            "en": "defines hygiene products, perfumes and cosmetics (cosmetics are for external use, to protect or beautify the body), and sets the advertising rules of arts. 58 and 59. Art. 58 §2º says advertising of cosmetics and hygiene products will follow specific regulation. Read on Planalto on 2026-12-18.",
+            "pt": "define produto de higiene, perfume e cosmético (cosmético é de uso externo, para proteção ou embelezamento do corpo) e traz as regras de propaganda dos arts. 58 e 59. O art. 58 §2º diz que a propaganda de cosméticos e produtos de higiene seguirá normas específicas em regulamento. Lida no Planalto em 2026-12-18.",
+            "es": "define producto de higiene, perfume y cosmético (cosmético es de uso externo, para proteger o embellecer el cuerpo) y trae las reglas de publicidad de los arts. 58 y 59. El art. 58 §2º dice que la publicidad de cosméticos y productos de higiene seguirá normas específicas en reglamento. Leída en Planalto el 2026-12-18."
+          }
+        },
+        {
+          "title": "Decreto 8.077/2013, art. 15 §3º",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d8077.htm",
+          "scope": {
+            "en": "advertising and labeling subject to sanitary surveillance and Anvisa's specific rules. Read on Planalto on 2026-12-18.",
+            "pt": "propaganda e rotulagem sujeitas à vigilância sanitária e à regulamentação específica da Anvisa. Lido no Planalto em 2026-12-18.",
+            "es": "publicidad y rotulado sujetos a la vigilancia sanitaria y a la reglamentación específica de la Anvisa. Leído en Planalto el 2026-12-18."
+          }
+        }
+      ],
+      "rules": {
+        "testimonials": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No cosmetics rule read deals with testimonials. This list's reading: what a testimonial says is attributed to the advertiser, so a therapeutic claim made by the customer falls under the same ban.",
+            "pt": "Nenhuma norma de cosméticos lida trata de depoimento. Leitura desta lista: o que o depoimento diz é atribuído ao anunciante, então alegação terapêutica feita pelo cliente cai na mesma vedação.",
+            "es": "Ninguna norma de cosméticos leída trata de testimonios. Lectura de esta lista: lo que dice el testimonio se atribuye al anunciante, así que una afirmación terapéutica hecha por el cliente cae en la misma prohibición."
+          }
+        },
+        "before_after": {
+          "status": "silent",
+          "ref": "Lei 6.360 art. 59 (leitura)",
+          "note": {
+            "en": "No literal rule. This list's reading: a result image that suggests treatment or action beyond intact skin can be read as a therapeutic claim or as misleading (Voto 78/2026).",
+            "pt": "Sem regra literal. Leitura desta lista: imagem de resultado que sugira tratamento ou ação além da pele íntegra pode ser lida como alegação terapêutica ou indução a erro (Voto 78/2026).",
+            "es": "Sin regla literal. Lectura de esta lista: una imagen de resultado que sugiera tratamiento o acción más allá de la piel íntegra puede leerse como afirmación terapéutica o inducción a error (Voto 78/2026)."
+          }
+        },
+        "prices": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No rule on prices or promotions was found for cosmetics.",
+            "pt": "Nenhuma regra de preço ou promoção encontrada para cosméticos.",
+            "es": "No se encontró ninguna regla de precio o promoción para cosméticos."
+          }
+        },
+        "guarantee": {
+          "status": "forbidden",
+          "ref": "RDC 907/2024 art. 12 I e II (numeração não oficial); Lei 6.360 art. 59",
+          "note": {
+            "en": "Labeling cannot mislead about the product's properties or carry therapeutic claims. Anvisa treated relief of skin irritation as a therapeutic claim (Voto 78/2026). This list's reading: cure, treat and relieve fall into the same ban.",
+            "pt": "A rotulagem não pode induzir a erro quanto às propriedades do produto nem trazer alegação terapêutica. A Anvisa tratou alívio de irritação da pele como alegação terapêutica (Voto 78/2026). Leitura desta lista: cura, trata e alivia caem na mesma vedação.",
+            "es": "El rotulado no puede inducir a error sobre las propiedades del producto ni traer afirmaciones terapéuticas. La Anvisa trató el alivio de irritaciones de la piel como afirmación terapéutica (Voto 78/2026). Lectura de esta lista: cura, trata y alivia caen en la misma prohibición."
+          }
+        },
+        "paid_ads": {
+          "status": "silent",
+          "ref": "Lei 6.360 art. 58; Decreto 8.077 art. 15 §3º",
+          "note": {
+            "en": "No restriction of medium or schedule in the texts read, and no rule on influencers was confirmed. Advertising is subject to surveillance, and extending the labeling ban on therapeutic claims to ads is this list's reading of art. 59.",
+            "pt": "Sem restrição de meio ou horário nos textos lidos, e nenhuma regra sobre influenciador foi confirmada. A propaganda fica sujeita à vigilância, e estender ao anúncio a vedação de alegação terapêutica da rotulagem é leitura desta lista sobre o art. 59.",
+            "es": "Sin restricción de medio u horario en los textos leídos, y no se confirmó ninguna regla sobre influenciadores. La publicidad está sujeta a vigilancia, y extender al anuncio la prohibición de afirmaciones terapéuticas del rotulado es lectura de esta lista sobre el art. 59."
+          }
+        },
+        "reviews": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No specific rule. This list's reading: a review republished by the advertiser is advertising and follows art. 59.",
+            "pt": "Sem regra específica. Leitura desta lista: avaliação republicada pelo anunciante é propaganda e segue o art. 59.",
+            "es": "Sin regla específica. Lectura de esta lista: una reseña republicada por el anunciante es publicidad y sigue el art. 59."
+          }
+        },
+        "content": {
+          "status": "conditional",
+          "ref": "Lei 6.360 arts. 3º V e 59; Voto 78/2026",
+          "note": {
+            "en": "Educational content cannot attribute a therapeutic action or a property different from the regularized one. Anvisa states that cosmetics act on intact skin and have no therapeutic purpose.",
+            "pt": "Conteúdo educativo não pode atribuir ao produto ação terapêutica nem propriedade diferente da regularizada. A Anvisa afirma que cosmético atua em pele íntegra e sem finalidade terapêutica.",
+            "es": "El contenido educativo no puede atribuir al producto una acción terapéutica ni una propiedad distinta de la regularizada. La Anvisa afirma que el cosmético actúa sobre piel íntegra y sin finalidad terapéutica."
+          }
+        },
+        "disclosures": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "Labeling has its own mandatory items (such as the ingredient list), but no warning required in every advertising piece was found for cosmetics.",
+            "pt": "A rotulagem tem itens obrigatórios próprios (como a lista de ingredientes), mas nenhuma advertência exigida em toda peça de propaganda foi encontrada para cosméticos.",
+            "es": "El rotulado tiene ítems obligatorios propios (como la lista de ingredientes), pero no se encontró ninguna advertencia exigida en toda pieza publicitaria de cosméticos."
+          }
+        }
+      },
+      "seo_notes": [
+        {
+          "en": "Product pages, ads and the Business Profile should use the same claims as the label, with appearance verbs (moisturizes, beautifies) and never cure, treat or relieve (Lei 6.360 arts. 3º V and 59; Voto 78/2026).",
+          "pt": "Página de produto, anúncio e Perfil da Empresa devem usar as mesmas alegações do rótulo, com verbos de aparência (hidrata, embeleza) e nunca cura, trata ou alivia (Lei 6.360 arts. 3º V e 59; Voto 78/2026).",
+          "es": "Las páginas de producto, los anuncios y el Perfil de Empresa deben usar las mismas afirmaciones del rótulo, con verbos de apariencia (hidrata, embellece) y nunca cura, trata o alivia (Lei 6.360 arts. 3º V y 59; Voto 78/2026)."
+        },
+        {
+          "en": "Keyword targeting for disease or symptom terms (acne treatment, dermatitis relief) pushes a cosmetic page toward a therapeutic claim. This list's reading is to target appearance and care terms.",
+          "pt": "Mirar keyword de doença ou sintoma (tratamento de acne, alívio de dermatite) empurra a página de cosmético para alegação terapêutica. A leitura desta lista é mirar termos de aparência e cuidado.",
+          "es": "Apuntar a palabras clave de enfermedades o síntomas (tratamiento del acné, alivio de dermatitis) empuja la página de un cosmético hacia una afirmación terapéutica. La lectura de esta lista es apuntar a términos de apariencia y cuidado."
+        }
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "anvisa-alimentos",
+      "name": {"en": "ANVISA: food and supplements", "pt": "ANVISA: alimentos e suplementos", "es": "ANVISA: alimentos y suplementos"},
+      "regulator": "ANVISA",
+      "kind": "law",
+      "covers": {
+        "en": "Food in general and food supplements. Labeling rules also apply to advertising texts about food.",
+        "pt": "Alimentos em geral e suplementos alimentares. As regras de rotulagem valem também para os textos de propaganda de alimentos.",
+        "es": "Alimentos en general y suplementos alimenticios. Las reglas de rotulado valen también para los textos publicitarios de alimentos."
+      },
+      "norms": [
+        {
+          "title": "Decreto-Lei 986/1969, arts. 20 a 23 e 31",
+          "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/Del0986.htm",
+          "scope": {
+            "en": "basic food rules, of 21 October 1969, in force with later changes. Labeling rules apply to advertising texts (art. 23), and inspection extends to advertising (art. 31).",
+            "pt": "normas básicas sobre alimentos, de 21/10/1969, em vigor com alterações posteriores. As regras de rotulagem valem para textos de propaganda (art. 23), e a fiscalização se estende à publicidade (art. 31).",
+            "es": "normas básicas sobre alimentos, del 21/10/1969, vigente con cambios posteriores. Las reglas de rotulado valen para los textos publicitarios (art. 23), y la fiscalización se extiende a la publicidad (art. 31)."
+          }
+        },
+        {
+          "title": "Resolução-RDC 243/2018",
+          "url": "https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2018/rdc0243_26_07_2018.pdf",
+          "scope": {
+            "en": "health requirements for food supplements, of 26 July 2018, in force. A 2025 public consultation proposed changes, with the final result not confirmed.",
+            "pt": "requisitos sanitários dos suplementos alimentares, de 26/07/2018, em vigor. Uma consulta pública de 2025 propôs alterações, sem resultado final confirmado.",
+            "es": "requisitos sanitarios de los suplementos alimenticios, del 26/07/2018, vigente. Una consulta pública de 2025 propuso cambios, sin resultado final confirmado."
+          }
+        },
+        {
+          "title": "Resolução-RDC 429/2020",
+          "url": "https://www.gov.br/anvisa/en/rules-and-regulations/arquivos/rdc-429_2020.pdf",
+          "scope": {
+            "en": "nutrition labeling of packaged food, of 8 October 2020, in force, read in Anvisa's official English translation.",
+            "pt": "rotulagem nutricional de alimentos embalados, de 08/10/2020, em vigor, lida na tradução oficial em inglês publicada pela Anvisa.",
+            "es": "rotulado nutricional de alimentos envasados, del 08/10/2020, vigente, leída en la traducción oficial al inglés publicada por la Anvisa."
+          }
+        }
+      ],
+      "rules": {
+        "testimonials": {
+          "status": "conditional",
+          "ref": "DL 986 arts. 21 e 23; RDC 243 art. 17 I",
+          "note": {
+            "en": "No rule on testimonials as such. Indications that mislead about quality or nature are forbidden in advertising too, and a supplement cannot claim or suggest a medicinal or therapeutic purpose. This list's reading: a testimonial saying it treated or cured falls under that ban.",
+            "pt": "Não há regra sobre depoimento como categoria. Indicação que induza a erro sobre qualidade ou natureza é vedada também na propaganda, e suplemento não pode afirmar nem sugerir finalidade medicamentosa ou terapêutica. Leitura desta lista: depoimento que diga que tratou ou curou cai nessa vedação.",
+            "es": "No hay regla sobre testimonios como categoría. Las indicaciones que induzcan a error sobre calidad o naturaleza están prohibidas también en la publicidad, y un suplemento no puede afirmar ni sugerir una finalidad medicinal o terapéutica. Lectura de esta lista: un testimonio que diga que trató o curó cae en esa prohibición."
+          }
+        },
+        "before_after": {
+          "status": "conditional",
+          "ref": "RDC 243 art. 17 I e IV; DL 986 art. 21",
+          "note": {
+            "en": "No article names before and after, but graphic representations that imply a therapeutic purpose or superiority over conventional food are forbidden for supplements. This list's reading: weight-loss before and after images are risky.",
+            "pt": "Nenhum artigo cita antes e depois, mas representação gráfica que implique finalidade terapêutica ou superioridade sobre alimento convencional é vedada para suplemento. Leitura desta lista: antes e depois de emagrecimento é arriscado.",
+            "es": "Ningún artículo menciona el antes y después, pero la representación gráfica que implique finalidad terapéutica o superioridad sobre el alimento convencional está prohibida para suplementos. Lectura de esta lista: el antes y después de adelgazamiento es arriesgado."
+          }
+        },
+        "prices": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "The articles read have no rule on prices or promotions for food in general. Infant formulas and bottles are in the NBCAL sector.",
+            "pt": "Os artigos lidos não têm regra de preço ou promoção para alimento em geral. Fórmulas infantis e mamadeiras estão no setor da NBCAL.",
+            "es": "Los artículos leídos no tienen reglas de precio o promoción para alimentos en general. Las fórmulas infantiles y los biberones están en el sector de la NBCAL."
+          }
+        },
+        "guarantee": {
+          "status": "forbidden",
+          "ref": "DL 986 arts. 20 a 22; RDC 243 arts. 16 e 17 I",
+          "note": {
+            "en": "Superlatives only as allowed by the identity standard, and quality indications not provided for are forbidden. Supplement claims are limited to the ones authorized by Anvisa, with no change of wording (art. 16 §1º), and the list of authorized claims was not read for this version.",
+            "pt": "Superlativo só conforme o padrão de identidade, e indicação de qualidade não prevista é vedada. Alegação de suplemento fica restrita às autorizadas pela Anvisa, sem variação no texto (art. 16 §1º), e a lista das alegações autorizadas não foi lida nesta versão.",
+            "es": "Superlativos solo según el estándar de identidad, y las indicaciones de calidad no previstas están prohibidas. Las afirmaciones de suplementos se limitan a las autorizadas por la Anvisa, sin cambio de redacción (art. 16 §1º), y la lista de afirmaciones autorizadas no se leyó en esta versión."
+          }
+        },
+        "paid_ads": {
+          "status": "conditional",
+          "ref": "DL 986 arts. 23 e 31; RDC 243 arts. 16 e 17",
+          "note": {
+            "en": "Labeling rules apply to advertising texts and materials, and inspection covers advertising. No restriction of medium or schedule was found for food in general.",
+            "pt": "As regras de rotulagem valem para textos e matérias de propaganda, e a fiscalização alcança a publicidade. Nenhuma restrição de meio ou horário foi encontrada para alimento em geral.",
+            "es": "Las reglas de rotulado valen para los textos y materiales publicitarios, y la fiscalización alcanza la publicidad. No se encontró ninguna restricción de medio u horario para alimentos en general."
+          }
+        },
+        "reviews": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No rule on customer reviews. This list's reading: republishing a review that says it cures, slims or treats equals the claim forbidden by RDC 243 art. 17.",
+            "pt": "Sem regra sobre avaliação de cliente. Leitura desta lista: republicar avaliação que diga que cura, emagrece ou trata equivale à alegação vedada pelo art. 17 da RDC 243.",
+            "es": "Sin regla sobre reseñas de clientes. Lectura de esta lista: republicar una reseña que diga que cura, adelgaza o trata equivale a la afirmación prohibida por el art. 17 de la RDC 243."
+          }
+        },
+        "content": {
+          "status": "conditional",
+          "ref": "RDC 243 art. 17; DL 986 art. 23",
+          "note": {
+            "en": "Educational content about a supplement cannot suggest a therapeutic purpose.",
+            "pt": "Conteúdo educativo sobre suplemento não pode sugerir finalidade terapêutica.",
+            "es": "El contenido educativo sobre un suplemento no puede sugerir una finalidad terapéutica."
+          }
+        },
+        "disclosures": {
+          "status": "required",
+          "ref": "RDC 243 arts. 12 a 15; RDC 429 arts. 18 e 30",
+          "note": {
+            "en": "The name Suplemento Alimentar near the brand, nutrition labeling and front-of-pack labeling are mandatory. They are label rules, and their use on the website is this list's reading.",
+            "pt": "A designação Suplemento Alimentar próxima à marca, a rotulagem nutricional e a rotulagem frontal são obrigatórias. São regras de rótulo, e o uso no site é leitura desta lista.",
+            "es": "La denominación Suplemento Alimentar cerca de la marca, el rotulado nutricional y el rotulado frontal son obligatorios. Son reglas de rótulo, y su uso en el sitio es lectura de esta lista."
+          }
+        }
+      },
+      "seo_notes": [
+        {
+          "en": "Supplement pages use only the claims authorized by Anvisa, word for word (RDC 243 art. 16 §1º). Check the official list before publishing, since it was not read for this version.",
+          "pt": "Página de suplemento usa só as alegações autorizadas pela Anvisa, palavra por palavra (RDC 243 art. 16 §1º). Confira a lista oficial antes de publicar, porque ela não foi lida nesta versão.",
+          "es": "Las páginas de suplementos usan solo las afirmaciones autorizadas por la Anvisa, palabra por palabra (RDC 243 art. 16 §1º). Verifique la lista oficial antes de publicar, porque no se leyó en esta versión."
+        },
+        {
+          "en": "Treat, cure, prevent disease and images that suggest a medicine fall under RDC 243 art. 17 I, and DL 986 art. 23 takes that to advertising, including ads and the Business Profile.",
+          "pt": "Trata, cura, previne doença e imagem que sugira remédio caem no art. 17 I da RDC 243, e o art. 23 do DL 986 leva isso à propaganda, inclusive anúncio e Perfil da Empresa.",
+          "es": "Trata, cura, previene enfermedades e imágenes que sugieran un medicamento caen en el art. 17 I de la RDC 243, y el art. 23 del DL 986 lleva eso a la publicidad, incluidos anuncios y el Perfil de Empresa."
+        }
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "nbcal",
+      "name": {"en": "NBCAL: infant food and bottles", "pt": "NBCAL: alimentos infantis e mamadeiras", "es": "NBCAL: alimentos infantiles y biberones"},
+      "regulator": "Ministério da Saúde e ANVISA",
+      "kind": "law",
+      "covers": {
+        "en": "Food for infants and young children (formulas, milks, transition and cereal-based foods) and bottles, teats and pacifiers.",
+        "pt": "Alimentos para lactentes e crianças de primeira infância (fórmulas, leites, alimentos de transição e à base de cereais) e mamadeiras, bicos e chupetas.",
+        "es": "Alimentos para lactantes y niños de primera infancia (fórmulas, leches, alimentos de transición y a base de cereales) y biberones, tetinas y chupetes."
+      },
+      "norms": [
+        {
+          "title": "Lei 11.265/2006",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11265.htm",
+          "scope": {
+            "en": "law on the marketing of food for infants and young children and related products, of 3 January 2006, in force. Arts. 1º to 9º, 18 and 19 read on Planalto on 2026-12-18. Its regulation (Decreto 9.579/2018) was not read.",
+            "pt": "lei sobre a comercialização de alimentos para lactentes e crianças de primeira infância e produtos correlatos, de 03/01/2006, em vigor. Arts. 1º a 9º, 18 e 19 lidos no Planalto em 2026-12-18. O regulamento (Decreto 9.579/2018) não foi lido.",
+            "es": "ley sobre la comercialización de alimentos para lactantes y niños de primera infancia y productos relacionados, del 03/01/2006, vigente. Arts. 1º a 9º, 18 y 19 leídos en Planalto el 2026-12-18. Su reglamento (Decreto 9.579/2018) no se leyó."
+          }
+        }
+      ],
+      "rules": {
+        "testimonials": {
+          "status": "conditional",
+          "ref": "Lei 11.265 arts. 4º, 5º e 19 §1º",
+          "note": {
+            "en": "Commercial promotion, which includes testimonials, is forbidden in any medium for infant formulas, formulas for high-risk newborns and bottles, teats and pacifiers (art. 4º). Other covered foods may be promoted with the mandatory notice of art. 5º. Educational material cannot carry texts, including from health professionals, that recommend or may induce the use of bottles, teats, pacifiers or breast milk substitutes.",
+            "pt": "Promoção comercial, o que inclui depoimento, é vedada em qualquer meio para fórmula infantil para lactentes, fórmula para recém-nascido de alto risco e mamadeiras, bicos e chupetas (art. 4º). Os demais alimentos abrangidos podem ser promovidos com o destaque obrigatório do art. 5º. Material educativo não pode ter textos, inclusive de profissionais de saúde, que recomendem ou possam induzir o uso de mamadeira, bico, chupeta ou substituto do leite materno.",
+            "es": "La promoción comercial, que incluye testimonios, está prohibida en cualquier medio para fórmulas infantiles para lactantes, fórmulas para recién nacidos de alto riesgo y biberones, tetinas y chupetes (art. 4º). Los demás alimentos cubiertos pueden promoverse con el aviso obligatorio del art. 5º. El material educativo no puede tener textos, incluso de profesionales de salud, que recomienden o puedan inducir el uso de biberones, tetinas, chupetes o sustitutos de la leche materna."
+          }
+        },
+        "before_after": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "The articles read do not deal with before and after images. The general ban of art. 4º covers any promotion of the products it lists.",
+            "pt": "Os artigos lidos não tratam de antes e depois. A vedação geral do art. 4º alcança qualquer promoção dos produtos que ele lista.",
+            "es": "Los artículos leídos no tratan del antes y después. La prohibición general del art. 4º alcanza cualquier promoción de los productos que enumera."
+          }
+        },
+        "prices": {
+          "status": "conditional",
+          "ref": "Lei 11.265 arts. 3º V e XXVII, 4º e 9º",
+          "note": {
+            "en": "Commercial promotion means any activity meant to induce purchase, so this list reads discounts, promotional packs and special displays of the products of art. 4º as forbidden. Donations or reduced prices to maternity wards and child care institutions are forbidden (art. 9º).",
+            "pt": "Promoção comercial é toda atividade que vise induzir a compra, então esta lista lê desconto, embalagem promocional e exposição especial dos produtos do art. 4º como vedados. Doação ou venda a preço reduzido a maternidades e instituições de assistência a crianças é proibida (art. 9º).",
+            "es": "La promoción comercial es toda actividad que busque inducir la compra, así que esta lista lee los descuentos, los envases promocionales y las exhibiciones especiales de los productos del art. 4º como prohibidos. Las donaciones o ventas a precio reducido a maternidades e instituciones de atención infantil están prohibidas (art. 9º)."
+          }
+        },
+        "guarantee": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "The articles read (1º to 9º, 18 and 19) do not deal with promises of results. The labeling articles were not checked for this version.",
+            "pt": "Os artigos lidos (1º a 9º, 18 e 19) não tratam de promessa de resultado. Os artigos de rotulagem não foram conferidos nesta versão.",
+            "es": "Los artículos leídos (1º a 9º, 18 y 19) no tratan de promesas de resultados. Los artículos de rotulado no se verificaron en esta versión."
+          }
+        },
+        "paid_ads": {
+          "status": "conditional",
+          "ref": "Lei 11.265 arts. 4º e 5º",
+          "note": {
+            "en": "Forbidden in any medium for infant formulas, formulas for high-risk newborns and bottles, teats and pacifiers (art. 4º). Follow-on formulas for young children, milks and transition or cereal-based foods may be advertised with the visual or audio notice of art. 5º.",
+            "pt": "Vedado em qualquer meio para fórmula infantil para lactentes, fórmula para recém-nascido de alto risco e mamadeiras, bicos e chupetas (art. 4º). Fórmula de seguimento para crianças de primeira infância, leites e alimentos de transição ou à base de cereais podem ser anunciados com o destaque visual ou auditivo do art. 5º.",
+            "es": "Prohibido en cualquier medio para fórmulas infantiles para lactantes, fórmulas para recién nacidos de alto riesgo y biberones, tetinas y chupetes (art. 4º). Las fórmulas de seguimiento para niños de primera infancia, las leches y los alimentos de transición o a base de cereales pueden anunciarse con el aviso visual o auditivo del art. 5º."
+          }
+        },
+        "reviews": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No rule on reviews. This list's reading: a review republished by the seller to promote a product of art. 4º is commercial promotion.",
+            "pt": "Sem regra sobre avaliação. Leitura desta lista: avaliação republicada pelo vendedor para promover produto do art. 4º é promoção comercial.",
+            "es": "Sin regla sobre reseñas. Lectura de esta lista: una reseña republicada por el vendedor para promover un producto del art. 4º es promoción comercial."
+          }
+        },
+        "content": {
+          "status": "conditional",
+          "ref": "Lei 11.265 arts. 3º XII e XXIV e 19",
+          "note": {
+            "en": "Educational material on infant feeding, including electronic information systems, must explain the benefits of breastfeeding and the other items of art. 19, cannot induce the use of bottles or substitutes, and cannot be produced or sponsored by manufacturers, importers, suppliers or distributors of the covered products (art. 19 §2º). Distributors include retailers (art. 3º XII).",
+            "pt": "Material educativo sobre alimentação infantil, inclusive em sistema eletrônico de informações, deve explicar os benefícios da amamentação e os demais itens do art. 19, não pode induzir o uso de mamadeira ou substituto e não pode ser produzido nem patrocinado por fabricante, importador, fornecedor ou distribuidor dos produtos abrangidos (art. 19 §2º). Distribuidor inclui o varejo (art. 3º XII).",
+            "es": "El material educativo sobre alimentación infantil, incluso en sistemas electrónicos de información, debe explicar los beneficios de la lactancia y los demás ítems del art. 19, no puede inducir el uso de biberones o sustitutos y no puede ser producido ni patrocinado por fabricantes, importadores, proveedores o distribuidores de los productos cubiertos (art. 19 §2º). Distribuidor incluye al comercio minorista (art. 3º XII)."
+          }
+        },
+        "disclosures": {
+          "status": "required",
+          "ref": "Lei 11.265 arts. 5º e 8º §2º",
+          "note": {
+            "en": "Promotion of the foods allowed to be promoted carries a Ministry of Health notice on breastfeeding, with the exact wording in art. 5º (one for follow-on formulas and milks, another for transition foods). Events sponsored by these companies carry the notice of art. 8º §2º.",
+            "pt": "A promoção dos alimentos que podem ser promovidos leva o destaque do Ministério da Saúde sobre aleitamento, com o texto exato no art. 5º (um para fórmulas de seguimento e leites, outro para alimentos de transição). Evento patrocinado por essas empresas leva o destaque do art. 8º §2º.",
+            "es": "La promoción de los alimentos que pueden promoverse lleva el aviso del Ministerio de Salud sobre lactancia, con el texto exacto en el art. 5º (uno para fórmulas de seguimiento y leches, otro para alimentos de transición). Los eventos patrocinados por estas empresas llevan el aviso del art. 8º §2º."
+          }
+        }
+      },
+      "seo_notes": [
+        {
+          "en": "No paid ads, Business Profile offers or promotional pages for infant formulas, bottles, teats and pacifiers (art. 4º). A store can list them, and this list's reading is that price, catalog and product page wording need a legal check.",
+          "pt": "Nada de anúncio pago, oferta no Perfil da Empresa ou página promocional para fórmula infantil, mamadeira, bico e chupeta (art. 4º). A loja pode listá-los, e a leitura desta lista é que preço, catálogo e texto de página de produto pedem checagem jurídica.",
+          "es": "Nada de anuncios pagos, ofertas en el Perfil de Empresa ni páginas promocionales para fórmulas infantiles, biberones, tetinas y chupetes (art. 4º). La tienda puede listarlos, y la lectura de esta lista es que el precio, el catálogo y el texto de la página de producto requieren revisión jurídica."
+        },
+        {
+          "en": "A store blog about infant feeding is educational material produced by a distributor, which art. 19 §2º forbids. Content strategy for these retailers should avoid that subject (this list's reading).",
+          "pt": "Blog de loja sobre alimentação infantil é material educativo produzido por distribuidor, o que o art. 19 §2º proíbe. A estratégia de conteúdo desses varejistas deve evitar o tema (leitura desta lista).",
+          "es": "Un blog de tienda sobre alimentación infantil es material educativo producido por un distribuidor, lo que el art. 19 §2º prohíbe. La estrategia de contenido de estos comercios debe evitar el tema (lectura de esta lista)."
+        },
+        {
+          "en": "Ads for the foods that may be promoted carry the art. 5º notice word for word, visual or audio depending on the medium.",
+          "pt": "Anúncio dos alimentos que podem ser promovidos leva o destaque do art. 5º palavra por palavra, visual ou auditivo conforme o meio.",
+          "es": "Los anuncios de los alimentos que pueden promoverse llevan el aviso del art. 5º palabra por palabra, visual o auditivo según el medio."
+        }
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "bebidas-alcoolicas",
+      "name": {"en": "Alcoholic beverages", "pt": "Bebidas alcoólicas", "es": "Bebidas alcohólicas"},
+      "regulator": "Lei 9.294/1996 e CONAR",
+      "kind": "mixed",
+      "covers": {
+        "en": "Alcoholic beverages. The law covers drinks above 13 degrees Gay-Lussac, and beers and wines are covered by CONAR's Annex P.",
+        "pt": "Bebidas alcoólicas. A lei alcança as bebidas acima de 13 graus Gay-Lussac, e cervejas e vinhos ficam no Anexo P do CONAR.",
+        "es": "Bebidas alcohólicas. La ley alcanza las bebidas de más de 13 grados Gay-Lussac, y las cervezas y los vinos quedan en el Anexo P del CONAR."
+      },
+      "norms": [
+        {
+          "title": "Lei 9.294/1996, arts. 1º parágrafo único, 4º e 4º-A",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9294.htm",
+          "scope": {
+            "en": "federal law, in force. For the law, alcoholic beverages are drinks with alcohol content above thirteen degrees Gay Lussac (art. 1º sole paragraph). Read on Planalto on 2026-12-18.",
+            "pt": "lei federal, em vigor. Para a lei, bebidas alcoólicas são as potáveis com teor alcoólico superior a treze graus Gay Lussac (art. 1º parágrafo único). Lida no Planalto em 2026-12-18.",
+            "es": "ley federal, vigente. Para la ley, bebidas alcohólicas son las bebidas potables con graduación superior a trece grados Gay Lussac (art. 1º párrafo único). Leída en Planalto el 2026-12-18."
+          }
+        },
+        {
+          "title": "CBAP, Anexo P (cervejas e vinhos)",
+          "url": "https://www.conar.org.br/codigos?section=codigo",
+          "scope": {
+            "en": "CONAR self-regulation for beers and wines, read on the code page on 2026-12-18. Annex A (spirits) and Annex T (ices) were not read, and neither was the resolution with the exact warning wording.",
+            "pt": "autorregulação do CONAR para cervejas e vinhos, lida na página do código em 2026-12-18. O Anexo A (destilados) e o Anexo T (ices) não foram lidos, nem a resolução com o texto exato da advertência.",
+            "es": "autorregulación del CONAR para cervezas y vinos, leída en la página del código el 2026-12-18. El Anexo A (destilados) y el Anexo T (ices) no se leyeron, ni la resolución con el texto exacto de la advertencia."
+          }
+        }
+      ],
+      "rules": {
+        "testimonials": {
+          "status": "conditional",
+          "ref": "Lei 9.294 art. 4º §1º; Anexo P itens 2 e 3",
+          "note": {
+            "en": "The law forbids linking the product to greater success or sexuality. Under Annex P, children and teenagers do not appear, anyone shown must be and look over 25, and a famous person follows Annex Q item 2.",
+            "pt": "A lei veda associar o produto a maior êxito ou sexualidade. Pelo Anexo P, crianças e adolescentes não figuram, quem aparece deve ser e parecer maior de 25 anos, e pessoa famosa segue o item 2 do Anexo Q.",
+            "es": "La ley prohíbe asociar el producto a un mayor éxito o a la sexualidad. Según el Anexo P, niños y adolescentes no aparecen, quien aparece debe ser y parecer mayor de 25 años, y una persona famosa sigue el ítem 2 del Anexo Q."
+          }
+        },
+        "before_after": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No specific article.",
+            "pt": "Sem artigo específico.",
+            "es": "Sin artículo específico."
+          }
+        },
+        "prices": {
+          "status": "conditional",
+          "ref": "Anexo P item 1",
+          "note": {
+            "en": "The law does not regulate prices. Annex P forbids imperative appeals to consume and offers of an exaggerated number of units.",
+            "pt": "A lei não regula preço. O Anexo P veda apelo imperativo de consumo e oferta exagerada de unidades.",
+            "es": "La ley no regula precios. El Anexo P prohíbe la apelación imperativa al consumo y la oferta exagerada de unidades."
+          }
+        },
+        "guarantee": {
+          "status": "conditional",
+          "ref": "Lei 9.294 art. 4º §1º; Anexo P item 3",
+          "note": {
+            "en": "No link to Olympic or competitive sport, healthy performance of any activity, driving, or greater success or sexuality. Annex P also forbids scenes that show or suggest drinking and links to social success or seduction.",
+            "pt": "Nada de associar a esporte olímpico ou de competição, ao desempenho saudável de qualquer atividade, à condução de veículos ou a maior êxito ou sexualidade. O Anexo P também veda cena que apresente ou sugira a ingestão e associação a êxito social ou sedução.",
+            "es": "Nada de asociar al deporte olímpico o de competición, al desempeño saludable de cualquier actividad, a la conducción de vehículos o a un mayor éxito o sexualidad. El Anexo P también prohíbe escenas que muestren o sugieran la ingestión y la asociación con el éxito social o la seducción."
+          }
+        },
+        "paid_ads": {
+          "status": "conditional",
+          "ref": "Lei 9.294 art. 4º caput; Anexo P itens 2 e 4",
+          "note": {
+            "en": "Drinks above 13 degrees Gay-Lussac: radio and TV advertising only between 9 pm and 6 am, and the law sets no schedule for the internet. Beers and wines: ads only in programs, publications or websites aimed mainly at adults, and internet videos follow the TV rule for the warning.",
+            "pt": "Bebidas acima de 13 graus Gay-Lussac: propaganda em rádio e TV só entre 21h e 6h, e a lei não fixa horário para a internet. Cervejas e vinhos: anúncio só em programação, publicação ou website dirigidos predominantemente a maiores, e vídeo na internet segue a regra da TV para a advertência.",
+            "es": "Bebidas de más de 13 grados Gay-Lussac: publicidad en radio y TV solo entre las 21 h y las 6 h, y la ley no fija horario para internet. Cervezas y vinos: anuncios solo en programas, publicaciones o sitios dirigidos principalmente a adultos, y los videos en internet siguen la regla de la TV para la advertencia."
+          }
+        },
+        "reviews": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No specific article.",
+            "pt": "Sem artigo específico.",
+            "es": "Sin artículo específico."
+          }
+        },
+        "content": {
+          "status": "conditional",
+          "ref": "Anexo P item 2",
+          "note": {
+            "en": "Brand websites of beers and wines must have a selective access device to keep minors from browsing them. The law has no article on editorial content.",
+            "pt": "Website de marca de cerveja e vinho deve ter dispositivo de acesso seletivo para evitar a navegação por menores. A lei não tem artigo sobre conteúdo editorial.",
+            "es": "Los sitios de marca de cervezas y vinos deben tener un dispositivo de acceso selectivo para evitar la navegación de menores. La ley no tiene artículo sobre contenido editorial."
+          }
+        },
+        "disclosures": {
+          "status": "required",
+          "ref": "Anexo P item 4; Lei 9.294 arts. 4º §2º e 4º-A",
+          "note": {
+            "en": "Annex P: every ad, in any medium, carries the warning clause defined by a CONAR resolution, whose exact wording was not read. The law requires the warning Evite o Consumo Excessivo de Álcool on labels (art. 4º §2º) and a notice inside points of sale that driving under the influence is a crime (art. 4º-A).",
+            "pt": "Anexo P: todo anúncio, em qualquer meio, traz a cláusula de advertência definida em resolução do CONAR, cujo texto exato não foi lido. A lei exige a advertência Evite o Consumo Excessivo de Álcool nos rótulos (art. 4º §2º) e aviso, dentro dos locais de venda, de que dirigir sob influência de álcool é crime (art. 4º-A).",
+            "es": "Anexo P: todo anuncio, en cualquier medio, lleva la cláusula de advertencia definida en una resolución del CONAR, cuyo texto exacto no se leyó. La ley exige la advertencia Evite o Consumo Excessivo de Álcool en las etiquetas (art. 4º §2º) y un aviso, dentro de los puntos de venta, de que conducir bajo los efectos del alcohol es delito (art. 4º-A)."
+          }
+        }
+      },
+      "seo_notes": [
+        {
+          "en": "Beer and wine brand sites need an age gate (Annex P item 2). This list's reading: keep the pages that answer searches indexable behind a gate that does not block crawling, and check how the search engine sees them.",
+          "pt": "Site de marca de cerveja e vinho precisa de verificação de idade (Anexo P item 2). Leitura desta lista: manter indexáveis as páginas que respondem a buscas, com uma verificação que não bloqueie o rastreamento, e conferir como o buscador as vê.",
+          "es": "Los sitios de marca de cervezas y vinos necesitan verificación de edad (Anexo P ítem 2). Lectura de esta lista: mantener indexables las páginas que responden a búsquedas, con una verificación que no bloquee el rastreo, y comprobar cómo las ve el buscador."
+        },
+        {
+          "en": "Bars, restaurants and retailers are also covered by Annex P (item 7), so their posts and ads about beer or wine follow the same rules.",
+          "pt": "Bar, restaurante e varejista também estão no Anexo P (item 7), então post e anúncio deles sobre cerveja ou vinho seguem as mesmas regras.",
+          "es": "Bares, restaurantes y comercios también están en el Anexo P (ítem 7), así que sus publicaciones y anuncios sobre cerveza o vino siguen las mismas reglas."
+        },
+        {
+          "en": "Site copy and ads should not link the drink to sport, driving, performance, success or seduction (Lei 9.294 art. 4º §1º; Annex P item 3).",
+          "pt": "Texto de site e anúncio não deve ligar a bebida a esporte, direção, desempenho, êxito ou sedução (Lei 9.294 art. 4º §1º; Anexo P item 3).",
+          "es": "Los textos del sitio y los anuncios no deben vincular la bebida al deporte, la conducción, el desempeño, el éxito o la seducción (Lei 9.294 art. 4º §1º; Anexo P ítem 3)."
+        }
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "tabaco",
+      "name": {"en": "Tobacco and e-cigarettes", "pt": "Tabaco e cigarro eletrônico", "es": "Tabaco y cigarrillo electrónico"},
+      "regulator": "Lei 9.294/1996 e ANVISA",
+      "kind": "law",
+      "covers": {
+        "en": "Cigarettes, cigars, pipes and any smoking product, and electronic smoking devices, whose advertising is fully forbidden.",
+        "pt": "Cigarros, charutos, cachimbos e qualquer produto fumígeno, e dispositivos eletrônicos para fumar, cuja propaganda é toda proibida.",
+        "es": "Cigarrillos, puros, pipas y cualquier producto fumígeno, y dispositivos electrónicos para fumar, cuya publicidad está totalmente prohibida."
+      },
+      "norms": [
+        {
+          "title": "Lei 9.294/1996, arts. 2º, 3º, 3º-A e 3º-B",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9294.htm",
+          "scope": {
+            "en": "federal law, in force, art. 3º as worded by Lei 12.546/2011. Read on Planalto on 2026-12-18.",
+            "pt": "lei federal, em vigor, art. 3º na redação da Lei 12.546/2011. Lida no Planalto em 2026-12-18.",
+            "es": "ley federal, vigente, art. 3º con la redacción de la Lei 12.546/2011. Leída en Planalto el 2026-12-18."
+          }
+        },
+        {
+          "title": "Resolução-RDC 855/2024",
+          "url": "https://saude.es.gov.br/Media/sesa/Legisla%C3%A7%C3%A3o/Outros/Resolu%C3%A7%C3%A3o%20da%20Diretoria%20Colegiada%20-%20RDC%20n%C2%BA%20855,%20de%2023_04_2024.pdf",
+          "scope": {
+            "en": "Anvisa rule of 23 April 2024 that forbids making, importing, selling, distributing, storing, transporting and advertising electronic smoking devices, in force since 2 May 2024, replacing RDC 46/2009. Read in a copy of the Anvisa text hosted by a state health department, since the Anvisa PDF did not open.",
+            "pt": "norma da Anvisa de 23/04/2024 que proíbe fabricação, importação, comercialização, distribuição, armazenamento, transporte e propaganda de dispositivos eletrônicos para fumar, em vigor desde 02/05/2024, no lugar da RDC 46/2009. Lida em cópia do texto da Anvisa hospedada por secretaria estadual de saúde, porque o PDF da Anvisa não abriu.",
+            "es": "norma de la Anvisa del 23/04/2024 que prohíbe fabricar, importar, vender, distribuir, almacenar, transportar y anunciar dispositivos electrónicos para fumar, vigente desde el 02/05/2024, en lugar de la RDC 46/2009. Leída en una copia del texto de la Anvisa alojada por una secretaría estatal de salud, porque el PDF de la Anvisa no se abrió."
+          }
+        }
+      ],
+      "rules": {
+        "testimonials": {
+          "status": "forbidden",
+          "ref": "Lei 9.294 art. 3º caput e §1º VI; RDC 855 arts. 2º VI e 3º",
+          "note": {
+            "en": "Commercial advertising of smoking products is forbidden throughout Brazil, except for displaying the products at the point of sale. Electronic smoking devices: all advertising is forbidden.",
+            "pt": "A propaganda comercial de produtos fumígenos é vedada em todo o território nacional, salvo a exposição no local de venda. Dispositivo eletrônico para fumar: toda propaganda é proibida.",
+            "es": "La publicidad comercial de productos fumígenos está prohibida en todo Brasil, salvo la exhibición en el punto de venta. Dispositivos electrónicos para fumar: toda publicidad está prohibida."
+          }
+        },
+        "before_after": {
+          "status": "forbidden",
+          "ref": "Lei 9.294 art. 3º; RDC 855 art. 3º",
+          "note": {
+            "en": "Advertising is forbidden, with no exception for images.",
+            "pt": "A propaganda é vedada, sem exceção para imagem.",
+            "es": "La publicidad está prohibida, sin excepción para imágenes."
+          }
+        },
+        "prices": {
+          "status": "conditional",
+          "ref": "Lei 9.294 arts. 3º caput e 3º-A I e II; RDC 855 art. 3º",
+          "note": {
+            "en": "Cigarettes: the only exception is display at the point of sale, with the warnings and a price table that includes the minimum retail price. Samples, gifts and sales by mail are forbidden. Electronic smoking devices: nothing is allowed.",
+            "pt": "Cigarro: a única exceção é a exposição no local de venda, com as advertências e a tabela de preços, que inclui o preço mínimo de venda no varejo. Amostra, brinde e venda por via postal são proibidos. Dispositivo eletrônico para fumar: nada é permitido.",
+            "es": "Cigarrillos: la única excepción es la exhibición en el punto de venta, con las advertencias y la tabla de precios, que incluye el precio mínimo de venta al público. Muestras, regalos y venta por correo están prohibidos. Dispositivos electrónicos para fumar: nada está permitido."
+          }
+        },
+        "guarantee": {
+          "status": "forbidden",
+          "ref": "Lei 9.294 art. 3º §1º; RDC 855 art. 2º VI d",
+          "note": {
+            "en": "No suggestion of well-being or health, calming or stimulating effects, or links to sport. For electronic devices, claims without scientific proof are themselves forbidden advertising.",
+            "pt": "Nada de sugerir bem-estar ou saúde, efeito calmante ou estimulante, nem associar a esporte. Para dispositivo eletrônico, alegação sem comprovação científica já é propaganda proibida.",
+            "es": "Nada de sugerir bienestar o salud, efectos calmantes o estimulantes, ni asociar al deporte. Para dispositivos electrónicos, una afirmación sin prueba científica ya es publicidad prohibida."
+          }
+        },
+        "paid_ads": {
+          "status": "forbidden",
+          "ref": "Lei 9.294 art. 3º-A III, V e VII; RDC 855 arts. 2º VI e 3º",
+          "note": {
+            "en": "Advertising through electronic media, including the internet, is forbidden, as are sponsorship of cultural or sports activities and paid product placement. For electronic devices, paid articles in media outlets are also forbidden advertising.",
+            "pt": "É proibida a propaganda por meio eletrônico, inclusive internet, assim como patrocínio de atividade cultural ou esportiva e merchandising. Para dispositivo eletrônico, matéria paga em veículo também é propaganda proibida.",
+            "es": "Está prohibida la publicidad por medios electrónicos, incluida internet, así como el patrocinio de actividades culturales o deportivas y el merchandising. Para dispositivos electrónicos, los artículos pagos en medios también son publicidad prohibida."
+          }
+        },
+        "reviews": {
+          "status": "forbidden",
+          "ref": "RDC 855 art. 2º VI e (leitura)",
+          "note": {
+            "en": "For electronic devices, any other form of communication that promotes the product and may encourage consumption is advertising. This list's reading: a review published to promote it falls under that definition.",
+            "pt": "Para dispositivo eletrônico, qualquer outra forma de comunicação que promova o produto e possa estimular o consumo é propaganda. Leitura desta lista: avaliação publicada para promovê-lo entra nessa definição.",
+            "es": "Para dispositivos electrónicos, cualquier otra forma de comunicación que promueva el producto y pueda estimular el consumo es publicidad. Lectura de esta lista: una reseña publicada para promoverlo entra en esa definición."
+          }
+        },
+        "content": {
+          "status": "conditional",
+          "ref": "RDC 855 art. 2º §2º",
+          "note": {
+            "en": "The definition of advertising does not reach purely technical and scientific debate about electronic devices. Outside it, content that promotes the product is advertising.",
+            "pt": "A definição de propaganda não alcança o debate de caráter exclusivamente técnico-científico sobre dispositivo eletrônico. Fora disso, conteúdo que promova o produto é propaganda.",
+            "es": "La definición de publicidad no alcanza el debate de carácter exclusivamente técnico y científico sobre dispositivos electrónicos. Fuera de eso, el contenido que promueva el producto es publicidad."
+          }
+        },
+        "disclosures": {
+          "status": "required",
+          "ref": "Lei 9.294 arts. 3º §§2º a 6º e 3º-B",
+          "note": {
+            "en": "Advertising material and packages carry Ministry of Health warnings with images, in the wording the Ministry sets. Packages also carry an extra warning on 30% of the lower front face (since 1 January 2016) and the Anvisa identification.",
+            "pt": "Material de propaganda e embalagem levam advertências do Ministério da Saúde com imagens, nas frases que o Ministério estabelece. A embalagem também leva advertência adicional em 30% da parte inferior da face frontal (desde 01/01/2016) e a identificação junto à Anvisa.",
+            "es": "El material publicitario y los envases llevan advertencias del Ministerio de Salud con imágenes, con las frases que fija el Ministerio. El envase también lleva una advertencia adicional en el 30% de la parte inferior de la cara frontal (desde el 01/01/2016) y la identificación ante la Anvisa."
+          }
+        }
+      },
+      "seo_notes": [
+        {
+          "en": "A site with price, catalog or product photos of smoking products is internet advertising, which art. 3º-A III forbids. The only exception is display inside the point of sale.",
+          "pt": "Site com preço, catálogo ou foto de produto fumígeno é propaganda pela internet, que o art. 3º-A III proíbe. A única exceção é a exposição dentro do local de venda.",
+          "es": "Un sitio con precio, catálogo o fotos de productos fumígenos es publicidad por internet, que el art. 3º-A III prohíbe. La única excepción es la exhibición dentro del punto de venta."
+        },
+        {
+          "en": "For e-cigarettes and vapes, catalog, display and brand in any medium, including digital, are forbidden advertising (RDC 855 art. 2º VI). This list's reading: a Business Profile or paid ad for a shop selling them works as promotion of the product.",
+          "pt": "Para cigarro eletrônico e vape, catálogo, mostruário e marca em qualquer meio, inclusive digital, são propaganda proibida (RDC 855 art. 2º VI). Leitura desta lista: Perfil da Empresa ou anúncio pago de loja que os vende funciona como divulgação do produto.",
+          "es": "Para cigarrillos electrónicos y vapeadores, catálogo, exhibición y marca en cualquier medio, incluido el digital, son publicidad prohibida (RDC 855 art. 2º VI). Lectura de esta lista: un Perfil de Empresa o un anuncio pago de una tienda que los vende funciona como promoción del producto."
+        }
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "agrotoxicos",
+      "name": {"en": "Pesticides", "pt": "Agrotóxicos", "es": "Agrotóxicos"},
+      "regulator": "Lei 9.294/1996 e MAPA",
+      "kind": "law",
+      "covers": {
+        "en": "Agricultural pesticides with toxic effect for humans, whose advertising is restricted to farmers and livestock producers.",
+        "pt": "Defensivos agrícolas com efeito tóxico para o ser humano, cuja propaganda é restrita a agricultores e pecuaristas.",
+        "es": "Defensivos agrícolas con efecto tóxico para el ser humano, cuya publicidad está restringida a agricultores y ganaderos."
+      },
+      "norms": [
+        {
+          "title": "Lei 9.294/1996, art. 8º",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9294.htm",
+          "scope": {
+            "en": "federal law, in force. Advertising of pesticides with toxic effect must be restricted to programs and publications aimed at farmers and livestock producers. Read on Planalto on 2026-12-18. Lei 14.785/2023 does not mention Lei 9.294 in the articles read.",
+            "pt": "lei federal, em vigor. A propaganda de defensivo agrícola com efeito tóxico deve restringir-se a programas e publicações dirigidas aos agricultores e pecuaristas. Lida no Planalto em 2026-12-18. A Lei 14.785/2023 não menciona a Lei 9.294 nos artigos lidos.",
+            "es": "ley federal, vigente. La publicidad de defensivos agrícolas con efecto tóxico debe restringirse a programas y publicaciones dirigidos a agricultores y ganaderos. Leída en Planalto el 2026-12-18. La Lei 14.785/2023 no menciona la Lei 9.294 en los artículos leídos."
+          }
+        },
+        {
+          "title": "Lei 14.785/2023",
+          "url": "https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2023/Lei/L14785.htm",
+          "scope": {
+            "en": "pesticide law of 27 December 2023, in force, which repealed Lei 7.802/1989 (art. 65 I). The articles read have no chapter on commercial advertising, only rules on labels and package inserts.",
+            "pt": "lei dos agrotóxicos de 27/12/2023, em vigor, que revogou a Lei 7.802/1989 (art. 65 I). Os artigos lidos não têm capítulo de propaganda comercial, só regras de rótulo e bula.",
+            "es": "ley de agrotóxicos del 27/12/2023, vigente, que derogó la Lei 7.802/1989 (art. 65 I). Los artículos leídos no tienen capítulo de publicidad comercial, solo reglas de rótulo y prospecto."
+          }
+        }
+      ],
+      "rules": {
+        "testimonials": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No article.",
+            "pt": "Sem artigo.",
+            "es": "Sin artículo."
+          }
+        },
+        "before_after": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No article.",
+            "pt": "Sem artigo.",
+            "es": "Sin artículo."
+          }
+        },
+        "prices": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No article.",
+            "pt": "Sem artigo.",
+            "es": "Sin artículo."
+          }
+        },
+        "guarantee": {
+          "status": "forbidden",
+          "ref": "Lei 14.785 art. 43 §2º",
+          "note": {
+            "en": "Optional information on labels and inserts cannot mislead about nature, composition, safety or efficacy, nor state that the product is safe or non-toxic. This is a label rule, and applying it to advertising is this list's reading.",
+            "pt": "Informação opcional em rótulo e bula não pode induzir a erro sobre natureza, composição, segurança ou eficácia, nem afirmar que o produto é seguro ou não tóxico. É regra de rótulo, e aplicá-la à propaganda é leitura desta lista.",
+            "es": "La información opcional en rótulos y prospectos no puede inducir a error sobre naturaleza, composición, seguridad o eficacia, ni afirmar que el producto es seguro o no tóxico. Es una regla de rótulo, y aplicarla a la publicidad es lectura de esta lista."
+          }
+        },
+        "paid_ads": {
+          "status": "conditional",
+          "ref": "Lei 9.294 art. 8º",
+          "note": {
+            "en": "Advertising must be restricted to programs and publications aimed at farmers and livestock producers, with a full explanation of application and precautions, as set by the Ministry of Agriculture and without prejudice to health rules.",
+            "pt": "A propaganda deve restringir-se a programas e publicações dirigidas aos agricultores e pecuaristas, com completa explicação sobre aplicação e precauções, conforme o Ministério da Agricultura e sem prejuízo das normas de saúde.",
+            "es": "La publicidad debe restringirse a programas y publicaciones dirigidos a agricultores y ganaderos, con explicación completa sobre aplicación y precauciones, según el Ministerio de Agricultura y sin perjuicio de las normas de salud."
+          }
+        },
+        "reviews": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No article.",
+            "pt": "Sem artigo.",
+            "es": "Sin artículo."
+          }
+        },
+        "content": {
+          "status": "conditional",
+          "ref": "Lei 9.294 art. 8º",
+          "note": {
+            "en": "Promotional content follows the medium restriction of art. 8º. The law does not deal with educational content.",
+            "pt": "Conteúdo promocional segue a restrição de meio do art. 8º. A lei não trata de conteúdo educativo.",
+            "es": "El contenido promocional sigue la restricción de medio del art. 8º. La ley no trata del contenido educativo."
+          }
+        },
+        "disclosures": {
+          "status": "required",
+          "ref": "Lei 9.294 art. 8º; Lei 14.785 art. 43",
+          "note": {
+            "en": "Advertising must carry a complete explanation of application and precautions (art. 8º), and labels and inserts have mandatory content. A specific warning phrase for advertising was not confirmed.",
+            "pt": "A propaganda deve trazer completa explicação sobre aplicação e precauções (art. 8º), e rótulo e bula têm conteúdo obrigatório. Frase de advertência específica para propaganda não foi confirmada.",
+            "es": "La publicidad debe traer una explicación completa sobre aplicación y precauciones (art. 8º), y rótulos y prospectos tienen contenido obligatorio. No se confirmó una frase de advertencia específica para la publicidad."
+          }
+        }
+      },
+      "seo_notes": [
+        {
+          "en": "An open product page or ad aimed at the general public for a toxic pesticide goes against art. 8º. Target audience and medium need to be farmers and livestock producers.",
+          "pt": "Página de produto aberta ou anúncio dirigido ao público geral para defensivo tóxico contraria o art. 8º. Público e meio precisam ser agricultores e pecuaristas.",
+          "es": "Una página de producto abierta o un anuncio dirigido al público general para un defensivo tóxico va contra el art. 8º. Público y medio deben ser agricultores y ganaderos."
+        },
+        {
+          "en": "Never write safe or non-toxic about the product (Lei 14.785 art. 43 §2º).",
+          "pt": "Nunca escreva seguro ou não tóxico sobre o produto (Lei 14.785 art. 43 §2º).",
+          "es": "Nunca escriba seguro o no tóxico sobre el producto (Lei 14.785 art. 43 §2º)."
+        }
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "apostas",
+      "name": {"en": "Fixed-odds betting", "pt": "Apostas de quota fixa", "es": "Apuestas de cuota fija"},
+      "regulator": "Presidência e Ministério da Fazenda",
+      "kind": "law",
+      "covers": {
+        "en": "Fixed-odds betting (bets). Since 25 September 2026 a provisional measure forbids its exploitation, offer and advertising in Brazil.",
+        "pt": "Apostas de quota fixa (bets). Desde 25/09/2026 uma medida provisória proíbe a exploração, a oferta e a publicidade no Brasil.",
+        "es": "Apuestas de cuota fija (bets). Desde el 25/09/2026 una medida provisional prohíbe su explotación, oferta y publicidad en Brasil."
+      },
+      "norms": [
+        {
+          "title": "Medida Provisória 1.394/2026",
+          "url": "https://www.planalto.gov.br/ccivil_03//_ato2023-2026/2026/mpv/mpv1394.htm",
+          "scope": {
+            "en": "provisional measure of 25 September 2026, in force with the force of law since publication (art. 30). It forbids the exploitation, offer, intermediation and advertising of fixed-odds betting. It still depends on conversion into law by Congress, with a deadline of 4 March 2027, and is challenged in direct actions of unconstitutionality at the STF, according to news reports not checked on the STF site. This list's reading: if it loses effect, the previous regime may come back.",
+            "pt": "medida provisória de 25/09/2026, em vigor com força de lei desde a publicação (art. 30). Proíbe a exploração, a oferta, a intermediação e a publicidade de apostas de quota fixa. Ainda depende de conversão em lei pelo Congresso, com prazo até 04/03/2027, e é questionada em ações diretas de inconstitucionalidade no STF, segundo noticiário não conferido no site do STF. Leitura desta lista: se perder a eficácia, o regime anterior pode voltar.",
+            "es": "medida provisional del 25/09/2026, vigente con fuerza de ley desde su publicación (art. 30). Prohíbe la explotación, la oferta, la intermediación y la publicidad de apuestas de cuota fija. Aún depende de su conversión en ley por el Congreso, con plazo hasta el 04/03/2027, y está cuestionada en acciones directas de inconstitucionalidad en el STF, según noticias no verificadas en el sitio del STF. Lectura de esta lista: si pierde eficacia, el régimen anterior puede volver."
+          }
+        },
+        {
+          "title": "Lei 14.790/2023",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14790.htm",
+          "scope": {
+            "en": "betting law of 29 December 2023, almost entirely repealed by MP 1.394/2026 (art. 29 II), including the advertising rules of arts. 16 and 17. Listed because guides still cite it.",
+            "pt": "lei das apostas de 29/12/2023, quase toda revogada pela MP 1.394/2026 (art. 29 II), inclusive as regras de publicidade dos arts. 16 e 17. Listada porque guias ainda a citam.",
+            "es": "ley de apuestas del 29/12/2023, casi totalmente derogada por la MP 1.394/2026 (art. 29 II), incluidas las reglas de publicidad de los arts. 16 y 17. Se lista porque las guías todavía la citan."
+          }
+        }
+      ],
+      "rules": {
+        "testimonials": {
+          "status": "forbidden",
+          "ref": "MP 1.394 art. 16 caput e §1º",
+          "note": {
+            "en": "All communication, advertising, marketing and sponsorship of fixed-odds betting is forbidden in any medium, covering all content that offers, promotes, publicizes or facilitates access, whatever the format or payment. This list's reading: testimonials fall under the general ban.",
+            "pt": "É vedada toda ação de comunicação, publicidade, propaganda, marketing e patrocínio de apostas de quota fixa, em qualquer meio, abrangendo todo conteúdo que oferte, promova, divulgue ou facilite o acesso, independentemente do formato ou da remuneração. Leitura desta lista: depoimento cai na vedação geral.",
+            "es": "Está prohibida toda acción de comunicación, publicidad, marketing y patrocinio de apuestas de cuota fija, en cualquier medio, abarcando todo contenido que ofrezca, promueva, divulgue o facilite el acceso, sin importar el formato o la remuneración. Lectura de esta lista: los testimonios caen en la prohibición general."
+          }
+        },
+        "before_after": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "The provisional measure does not deal with before and after images. The general ban of art. 16 covers any promotion.",
+            "pt": "A medida provisória não trata de antes e depois. A vedação geral do art. 16 alcança qualquer divulgação.",
+            "es": "La medida provisional no trata del antes y después. La prohibición general del art. 16 alcanza cualquier divulgación."
+          }
+        },
+        "prices": {
+          "status": "forbidden",
+          "ref": "MP 1.394 art. 16",
+          "note": {
+            "en": "Bonuses, promotions and offers are betting marketing and fall under the ban. The earlier rules of Lei 14.790 were repealed.",
+            "pt": "Bônus, promoção e oferta são marketing de apostas e entram na vedação. As regras anteriores da Lei 14.790 foram revogadas.",
+            "es": "Bonos, promociones y ofertas son marketing de apuestas y entran en la prohibición. Las reglas anteriores de la Lei 14.790 fueron derogadas."
+          }
+        },
+        "guarantee": {
+          "status": "forbidden",
+          "ref": "MP 1.394 art. 16",
+          "note": {
+            "en": "Any advertising is forbidden, so any claim about winnings is too. The earlier specific ban on unfounded claims about odds or winnings (Lei 14.790 art. 17) was repealed together with the law.",
+            "pt": "Toda publicidade é vedada, então qualquer afirmação sobre ganhos também. A vedação específica anterior a afirmações infundadas sobre probabilidades ou ganhos (Lei 14.790 art. 17) foi revogada com a lei.",
+            "es": "Toda publicidad está prohibida, así que cualquier afirmación sobre ganancias también. La prohibición específica anterior de afirmaciones infundadas sobre probabilidades o ganancias (Lei 14.790 art. 17) fue derogada con la ley."
+          }
+        },
+        "paid_ads": {
+          "status": "forbidden",
+          "ref": "MP 1.394 arts. 16 §1º, 18 e 19 a 22",
+          "note": {
+            "en": "Forbidden whatever the form of payment. The infringement is abusive advertising under the Consumer Protection Code (MP art. 18), and providers are liable if they do not stop circulation, with fines of up to 10% of the group's revenue in Brazil (arts. 19 to 22).",
+            "pt": "Vedado seja qual for a forma de remuneração. A infração é publicidade abusiva pelo Código de Defesa do Consumidor (art. 18 da MP), e provedores respondem se não impedirem a circulação, com multa de até 10% do faturamento do grupo no país (arts. 19 a 22).",
+            "es": "Prohibido cualquiera que sea la forma de remuneración. La infracción es publicidad abusiva según el Código de Defensa del Consumidor (art. 18 de la MP), y los proveedores responden si no impiden la circulación, con multa de hasta el 10% de la facturación del grupo en el país (arts. 19 a 22)."
+          }
+        },
+        "reviews": {
+          "status": "forbidden",
+          "ref": "MP 1.394 art. 16 §1º (leitura)",
+          "note": {
+            "en": "Content that promotes or facilitates access is forbidden. This list's reading: that reaches published recommendations and reviews of betting platforms.",
+            "pt": "Conteúdo que promova ou facilite o acesso é vedado. Leitura desta lista: isso alcança recomendação e avaliação publicadas de plataformas de apostas.",
+            "es": "El contenido que promueva o facilite el acceso está prohibido. Lectura de esta lista: eso alcanza recomendaciones y reseñas publicadas de plataformas de apuestas."
+          }
+        },
+        "content": {
+          "status": "conditional",
+          "ref": "MP 1.394 arts. 16 §1º e 17",
+          "note": {
+            "en": "Editorial content that offers, promotes or facilitates access is forbidden. Content published before 25 September 2026 is exempt only when the betting advertising is accessory to it (art. 17). Neutral information is not addressed (this list's reading).",
+            "pt": "Conteúdo editorial que oferte, promova ou facilite o acesso é vedado. Conteúdo publicado antes de 25/09/2026 só escapa quando a publicidade de apostas é acessória a ele (art. 17). Informação neutra não é tratada (leitura desta lista).",
+            "es": "El contenido editorial que ofrezca, promueva o facilite el acceso está prohibido. El contenido publicado antes del 25/09/2026 solo queda exento cuando la publicidad de apuestas es accesoria a él (art. 17). La información neutra no se trata (lectura de esta lista)."
+          }
+        },
+        "disclosures": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "The warnings, age limit and rating notice of Lei 14.790 were repealed with it. The new regime has no warning requirement because advertising itself is forbidden.",
+            "pt": "As advertências, a vedação a menores e o aviso de classificação indicativa da Lei 14.790 foram revogados com ela. O regime novo não tem exigência de advertência porque a própria publicidade é vedada.",
+            "es": "Las advertencias, el límite de edad y el aviso de clasificación de la Lei 14.790 fueron derogados con ella. El régimen nuevo no exige advertencias porque la propia publicidad está prohibida."
+          }
+        }
+      },
+      "seo_notes": [
+        {
+          "en": "Affiliate sites, comparison pages and bonus pages aimed at the Brazilian public fall under the ban of art. 16 §1º, whatever the payment model.",
+          "pt": "Site de afiliado, comparador e página de bônus dirigidos ao público brasileiro caem na vedação do art. 16 §1º, seja qual for o modelo de remuneração.",
+          "es": "Los sitios de afiliados, comparadores y páginas de bonos dirigidos al público brasileño caen en la prohibición del art. 16 §1º, cualquiera que sea el modelo de remuneración."
+        },
+        {
+          "en": "Ads, creator posts and sponsorships are forbidden (art. 16), and the platform that carries them is also liable (arts. 19 to 22).",
+          "pt": "Anúncio, post de criador e patrocínio são vedados (art. 16), e a plataforma que os veicula também responde (arts. 19 a 22).",
+          "es": "Los anuncios, las publicaciones de creadores y los patrocinios están prohibidos (art. 16), y la plataforma que los difunde también responde (arts. 19 a 22)."
+        },
+        {
+          "en": "The regime depends on a provisional measure under review in Congress and at the STF. Check its status before any decision about old content.",
+          "pt": "O regime depende de medida provisória em análise no Congresso e no STF. Confira a situação antes de qualquer decisão sobre conteúdo antigo.",
+          "es": "El régimen depende de una medida provisional en análisis en el Congreso y en el STF. Verifique su situación antes de cualquier decisión sobre contenido antiguo."
+        }
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "cvm-investimentos",
+      "name": {"en": "CVM: investments", "pt": "CVM: investimentos", "es": "CVM: inversiones"},
+      "regulator": "CVM",
+      "kind": "law",
+      "covers": {
+        "en": "Public offerings of securities, investment funds, securities analysts and investment advisers.",
+        "pt": "Ofertas públicas de valores mobiliários, fundos de investimento, analistas e consultores de valores mobiliários.",
+        "es": "Ofertas públicas de valores, fondos de inversión, analistas y asesores de valores."
+      },
+      "norms": [
+        {
+          "title": "Resolução CVM 160",
+          "url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol160.html",
+          "scope": {
+            "en": "public offerings of securities, of 13 July 2022, in force with later amendments. Arts. 10 to 12 deal with advertising of the offering.",
+            "pt": "ofertas públicas de distribuição de valores mobiliários, de 13/07/2022, em vigor com alterações posteriores. Os arts. 10 a 12 tratam da publicidade da oferta.",
+            "es": "ofertas públicas de distribución de valores, del 13/07/2022, vigente con modificaciones posteriores. Los arts. 10 a 12 tratan de la publicidad de la oferta."
+          }
+        },
+        {
+          "title": "Resolução CVM 20",
+          "url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol020.html",
+          "scope": {
+            "en": "securities analysts, of 25 February 2021, in force with later amendments.",
+            "pt": "atividade de analista de valores mobiliários, de 25/02/2021, em vigor com alterações posteriores.",
+            "es": "actividad de analista de valores, del 25/02/2021, vigente con modificaciones posteriores."
+          }
+        },
+        {
+          "title": "Resolução CVM 19",
+          "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol019consolid.pdf",
+          "scope": {
+            "en": "securities consulting (individual advice and recommendation), of 25 February 2021, in force with later amendments.",
+            "pt": "atividade de consultoria de valores mobiliários (orientação e recomendação individualizadas), de 25/02/2021, em vigor com alterações posteriores.",
+            "es": "actividad de consultoría de valores (orientación y recomendación individualizadas), del 25/02/2021, vigente con modificaciones posteriores."
+          }
+        },
+        {
+          "title": "Resolução CVM 175",
+          "url": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol175consolid.pdf",
+          "scope": {
+            "en": "investment funds, of 23 December 2022, in force with later amendments. Arts. 47 and 54 to 60 of the general part deal with disclosure material. The annexes by fund type were not read one by one.",
+            "pt": "fundos de investimento, de 23/12/2022, em vigor com alterações posteriores. Os arts. 47 e 54 a 60 da parte geral tratam de material de divulgação. Os anexos por tipo de fundo não foram lidos um a um.",
+            "es": "fondos de inversión, del 23/12/2022, vigente con modificaciones posteriores. Los arts. 47 y 54 a 60 de la parte general tratan del material de divulgación. Los anexos por tipo de fondo no se leyeron uno a uno."
+          }
+        }
+      ],
+      "rules": {
+        "testimonials": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "The four resolutions read do not deal with testimonials. Recommending an investment falls under the analyst and adviser rules (see Website and content).",
+            "pt": "As quatro resoluções lidas não tratam de depoimento. Recomendação de investimento cai nas regras de analista e consultor (veja Site e conteúdo).",
+            "es": "Las cuatro resoluciones leídas no tratan de testimonios. La recomendación de inversiones cae en las reglas de analista y asesor (vea Sitio y contenido)."
+          }
+        },
+        "before_after": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No rule on before and after images. Past performance is covered under Mandatory warnings.",
+            "pt": "Sem regra sobre antes e depois. Rentabilidade passada está em Advertências obrigatórias.",
+            "es": "Sin regla sobre el antes y después. La rentabilidad pasada está en Advertencias obligatorias."
+          }
+        },
+        "prices": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No rule on promotions, gifts, raffles or discounts in the texts read. Fees are required only when a piece cites performance (Res. 175 art. 56).",
+            "pt": "Nenhuma regra sobre promoção, brinde, sorteio ou desconto nos textos lidos. Taxas só são exigidas quando a peça cita rentabilidade (Res. 175 art. 56).",
+            "es": "Ninguna regla sobre promociones, regalos, sorteos o descuentos en los textos leídos. Las tasas solo se exigen cuando la pieza cita rentabilidad (Res. 175 art. 56)."
+          }
+        },
+        "guarantee": {
+          "status": "forbidden",
+          "ref": "Res. 20 art. 14 §1º; Res. 19 art. 12 §1º; Res. 175 art. 47 §2º; Res. 160 art. 12 §2º IV",
+          "note": {
+            "en": "Communication cannot promise future returns or assure or suggest guaranteed results or absence of risk. Wording cannot hide risks or mislead.",
+            "pt": "A comunicação não pode conter promessa de rentabilidade futura nem assegurar ou sugerir garantia de resultado ou isenção de risco. A linguagem não pode omitir riscos nem induzir a erro.",
+            "es": "La comunicación no puede prometer rentabilidad futura ni asegurar o sugerir garantía de resultados o ausencia de riesgo. El lenguaje no puede omitir riesgos ni inducir a error."
+          }
+        },
+        "paid_ads": {
+          "status": "conditional",
+          "ref": "Res. 160 arts. 11 e 12; Res. 20 art. 14 §2º; Res. 175 art. 54",
+          "note": {
+            "en": "Before the offering period, participants must refrain from advertising it, with exceptions (art. 11). After it starts, advertising material is allowed with sender identification and serene, moderate language (art. 12). Analyst rules apply to the internet, apps and electronic messages (Res. 20 art. 14 §2º).",
+            "pt": "Antes do período de oferta, quem participa deve abster-se de publicidade, com exceções (art. 11). Depois do início, material publicitário é permitido com identificação do remetente e linguagem serena e moderada (art. 12). As regras de analista valem para internet, aplicativos e mensagens eletrônicas (Res. 20 art. 14 §2º).",
+            "es": "Antes del período de oferta, quienes participan deben abstenerse de hacer publicidad, con excepciones (art. 11). Después del inicio, el material publicitario está permitido con identificación del remitente y lenguaje sereno y moderado (art. 12). Las reglas de analista valen para internet, aplicaciones y mensajes electrónicos (Res. 20 art. 14 §2º)."
+          }
+        },
+        "reviews": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "None of the four resolutions deals with online customer reviews.",
+            "pt": "Nenhuma das quatro resoluções trata de avaliação online de cliente.",
+            "es": "Ninguna de las cuatro resoluciones trata de reseñas en línea de clientes."
+          }
+        },
+        "content": {
+          "status": "conditional",
+          "ref": "Res. 20 arts. 1º e 2º; Res. 19 arts. 1º e 2º; Res. 160 art. 12 II",
+          "note": {
+            "en": "Text, video or presentation that analyzes a specific security or issuer and may influence investment decisions is an analysis report, reserved to accredited analysts. Individual investment advice is reserved to authorized advisers. This list's reading: general educational content that names no specific security falls outside these definitions.",
+            "pt": "Texto, vídeo ou apresentação que analisa valor mobiliário ou emissor determinado e possa influenciar decisão de investimento é relatório de análise, atividade privativa de analista credenciado. Orientação individualizada é privativa de consultor autorizado. Leitura desta lista: conteúdo educativo geral, sem indicar valor mobiliário específico, fica fora dessas definições.",
+            "es": "Un texto, video o presentación que analiza un valor o emisor determinado y pueda influir en decisiones de inversión es un informe de análisis, actividad reservada a analistas acreditados. La orientación individualizada está reservada a asesores autorizados. Lectura de esta lista: el contenido educativo general, sin indicar un valor específico, queda fuera de esas definiciones."
+          }
+        },
+        "disclosures": {
+          "status": "required",
+          "ref": "Res. 175 arts. 54, 55, 56, 57 e 59; Res. 160 art. 12 §1º",
+          "note": {
+            "en": "Fund material: identified as disclosure material, with risk warning and reference to the regulation (art. 54). Citing performance requires the data of art. 56 and comparison with a market index (art. 57), and past performance requires the warning that it does not guarantee future results and that funds are not guaranteed by the administrator, manager, insurance or FGC (art. 59).",
+            "pt": "Material de fundo: identificado como material de divulgação, com alerta de risco e referência ao regulamento (art. 54). Citar rentabilidade exige os dados do art. 56 e comparação com índice de mercado (art. 57), e rentabilidade passada exige a advertência de que ela não garante resultado futuro e de que fundos não têm garantia do administrador, gestor, seguro nem FGC (art. 59).",
+            "es": "Material de fondos: identificado como material de divulgación, con advertencia de riesgo y referencia al reglamento (art. 54). Citar rentabilidad exige los datos del art. 56 y la comparación con un índice de mercado (art. 57), y la rentabilidad pasada exige la advertencia de que no garantiza resultados futuros y de que los fondos no tienen garantía del administrador, el gestor, un seguro ni el FGC (art. 59)."
+          }
+        }
+      },
+      "seo_notes": [
+        {
+          "en": "A page or post that cites fund performance carries the art. 59 warning and the data of art. 56 in the same material. Guaranteed return and risk-free are forbidden (Res. 175 art. 47 §2º).",
+          "pt": "Página ou post que cita rentabilidade de fundo traz, no mesmo material, a advertência do art. 59 e os dados do art. 56. Rentabilidade garantida e sem risco são vedados (Res. 175 art. 47 §2º).",
+          "es": "Una página o publicación que cita la rentabilidad de un fondo lleva, en el mismo material, la advertencia del art. 59 y los datos del art. 56. Rentabilidad garantizada y sin riesgo están prohibidos (Res. 175 art. 47 §2º)."
+        },
+        {
+          "en": "Articles and videos that analyze a specific stock or issuer are analysis reports (Res. 20 art. 1º). Keep the blog on general education unless an accredited analyst signs it.",
+          "pt": "Artigo e vídeo que analisam ação ou emissor específico são relatório de análise (Res. 20 art. 1º). Mantenha o blog em educação geral, salvo se um analista credenciado assinar.",
+          "es": "Los artículos y videos que analizan una acción o emisor específico son informes de análisis (Res. 20 art. 1º). Mantenga el blog en educación general, salvo que lo firme un analista acreditado."
+        }
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "credito-ao-consumidor",
+      "name": {"en": "Consumer credit", "pt": "Crédito ao consumidor", "es": "Crédito al consumidor"},
+      "regulator": "Lei 8.078/1990 e CMN",
+      "kind": "law",
+      "covers": {
+        "en": "Offers of credit, financing and installment sales to consumers, by financial institutions, retailers and intermediaries.",
+        "pt": "Oferta de crédito, financiamento e venda a prazo ao consumidor, por instituições financeiras, varejistas e intermediários.",
+        "es": "Ofertas de crédito, financiación y venta a plazos al consumidor, por instituciones financieras, comercios e intermediarios."
+      },
+      "norms": [
+        {
+          "title": "Lei 8.078/1990 (CDC), arts. 37, 52, 54-B e 54-C",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+          "scope": {
+            "en": "Consumer Protection Code, of 11 September 1990, in force. Arts. 54-A to 54-G were added by Lei 14.181/2021 (over-indebtedness). Arts. 37, 52, 54-B and 54-C read on Planalto on 2026-12-18.",
+            "pt": "Código de Defesa do Consumidor, de 11/09/1990, em vigor. Os arts. 54-A a 54-G foram incluídos pela Lei 14.181/2021 (superendividamento). Arts. 37, 52, 54-B e 54-C lidos no Planalto em 2026-12-18.",
+            "es": "Código de Defensa del Consumidor, del 11/09/1990, vigente. Los arts. 54-A a 54-G se incluyeron por la Lei 14.181/2021 (sobreendeudamiento). Arts. 37, 52, 54-B y 54-C leídos en Planalto el 2026-12-18."
+          }
+        },
+        {
+          "title": "Resolução CMN 4.949/2021, art. 7º",
+          "url": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o%20CMN&p2=4949",
+          "scope": {
+            "en": "principles of the relationship between financial institutions and customers, of 30 September 2021, in force, amended by Res. CMN 5.117/2024. Only art. 7º was read.",
+            "pt": "princípios do relacionamento das instituições financeiras com clientes, de 30/09/2021, em vigor, alterada pela Res. CMN 5.117/2024. Só o art. 7º foi lido.",
+            "es": "principios de la relación de las instituciones financieras con sus clientes, del 30/09/2021, vigente, modificada por la Res. CMN 5.117/2024. Solo se leyó el art. 7º."
+          }
+        }
+      ],
+      "rules": {
+        "testimonials": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No specific rule. The general ban on misleading advertising (CDC art. 37) applies.",
+            "pt": "Sem regra específica. Vale a vedação geral à publicidade enganosa (CDC art. 37).",
+            "es": "Sin regla específica. Rige la prohibición general de la publicidad engañosa (CDC art. 37)."
+          }
+        },
+        "before_after": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No specific rule.",
+            "pt": "Sem regra específica.",
+            "es": "Sin regla específica."
+          }
+        },
+        "prices": {
+          "status": "required",
+          "ref": "CDC arts. 52 e 54-B I a V e §3º",
+          "note": {
+            "en": "Before contracting: price in reais, late interest and effective annual rate, legal charges, number and frequency of installments and total to pay (art. 52). At the time of the offer: total effective cost, monthly effective rate and late charges, installment amount and offer validity of at least 2 days, supplier name and address, and the right to early repayment (art. 54-B). The offer itself must show at least the total effective cost, the lender and the total with and without financing (§3º).",
+            "pt": "Antes da contratação: preço em moeda nacional, juros de mora e taxa efetiva anual, acréscimos legais, número e periodicidade das prestações e soma total a pagar (art. 52). No momento da oferta: custo efetivo total, taxa efetiva mensal e encargos de atraso, montante das prestações e validade da oferta de no mínimo 2 dias, nome e endereço do fornecedor e o direito à liquidação antecipada (art. 54-B). A própria oferta deve indicar, no mínimo, o custo efetivo total, o agente financiador e a soma total a pagar, com e sem financiamento (§3º).",
+            "es": "Antes de contratar: precio en moneda nacional, intereses de mora y tasa efectiva anual, cargos legales, número y periodicidad de las cuotas y total a pagar (art. 52). En el momento de la oferta: costo efectivo total, tasa efectiva mensual y cargos por atraso, monto de las cuotas y validez de la oferta de al menos 2 días, nombre y dirección del proveedor y el derecho al pago anticipado (art. 54-B). La oferta misma debe indicar, como mínimo, el costo efectivo total, el agente financiador y el total a pagar, con y sin financiación (§3º)."
+          }
+        },
+        "guarantee": {
+          "status": "forbidden",
+          "ref": "CDC art. 54-C II e III",
+          "note": {
+            "en": "In any credit offer, advertising or not, it is forbidden to indicate, expressly or implicitly, that the operation can be closed without checking credit bureaus or without assessing the consumer's financial situation, and to hide or obscure the costs and risks.",
+            "pt": "Em qualquer oferta de crédito, publicitária ou não, é vedado indicar, expressa ou implicitamente, que a operação poderá ser concluída sem consulta a serviços de proteção ao crédito ou sem avaliação da situação financeira do consumidor, e ocultar ou dificultar a compreensão dos ônus e riscos.",
+            "es": "En cualquier oferta de crédito, publicitaria o no, está prohibido indicar, expresa o implícitamente, que la operación podrá concluirse sin consultar los servicios de protección al crédito o sin evaluar la situación financiera del consumidor, y ocultar o dificultar la comprensión de los costos y riesgos."
+          }
+        },
+        "paid_ads": {
+          "status": "conditional",
+          "ref": "CDC art. 54-C caput e IV; Res. CMN 4.949 art. 7º",
+          "note": {
+            "en": "The bans of art. 54-C apply to advertising offers, and pressuring or harassing the consumer to contract is forbidden, especially an elderly, illiterate, ill or vulnerable consumer or when a prize is involved. Institutions must keep offers and advertising consistent with their relationship policy (CMN 4.949 art. 7º).",
+            "pt": "As vedações do art. 54-C valem para a oferta publicitária, e é vedado assediar ou pressionar o consumidor a contratar, principalmente idoso, analfabeto, doente ou em vulnerabilidade agravada ou quando houver prêmio. As instituições devem manter oferta e publicidade consistentes com a política de relacionamento (CMN 4.949 art. 7º).",
+            "es": "Las prohibiciones del art. 54-C valen para la oferta publicitaria, y está prohibido acosar o presionar al consumidor para contratar, sobre todo si es mayor, analfabeto, enfermo o vulnerable o si hay un premio. Las instituciones deben mantener la oferta y la publicidad coherentes con su política de relación (CMN 4.949 art. 7º)."
+          }
+        },
+        "reviews": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No specific rule.",
+            "pt": "Sem regra específica.",
+            "es": "Sin regla específica."
+          }
+        },
+        "content": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No rule on editorial content about credit. When the text is advertising, the ban on misleading advertising applies (CDC art. 37 §1º).",
+            "pt": "Sem regra sobre conteúdo editorial de crédito. Quando o texto é publicidade, vale a vedação à publicidade enganosa (CDC art. 37 §1º).",
+            "es": "Sin regla sobre contenido editorial de crédito. Cuando el texto es publicidad, rige la prohibición de la publicidad engañosa (CDC art. 37 §1º)."
+          }
+        },
+        "disclosures": {
+          "status": "required",
+          "ref": "CDC arts. 52 e 54-B §3º",
+          "note": {
+            "en": "The minimum information of the offer, listed under Prices and promotions, works as the mandatory disclosure of every credit ad.",
+            "pt": "As informações mínimas da oferta, listadas em Preço e promoção, funcionam como a advertência obrigatória de todo anúncio de crédito.",
+            "es": "La información mínima de la oferta, listada en Precio y promociones, funciona como la advertencia obligatoria de todo anuncio de crédito."
+          }
+        }
+      },
+      "seo_notes": [
+        {
+          "en": "A page or ad that highlights a rate or installment shows, in the same offer, the total effective cost, the lender and the total with and without financing (art. 54-B §3º).",
+          "pt": "Página ou anúncio que destaca taxa ou parcela mostra, na mesma oferta, o custo efetivo total, o agente financiador e a soma total com e sem financiamento (art. 54-B §3º).",
+          "es": "Una página o anuncio que destaca una tasa o cuota muestra, en la misma oferta, el costo efectivo total, el agente financiador y el total con y sin financiación (art. 54-B §3º)."
+        },
+        {
+          "en": "Keywords and ad copy such as no credit check or no credit analysis are forbidden by art. 54-C II, in any offer.",
+          "pt": "Keyword e texto de anúncio como sem consulta ao SPC ou sem análise de crédito são vedados pelo art. 54-C II, em qualquer oferta.",
+          "es": "Palabras clave y textos de anuncio como sin consulta al buró de crédito o sin análisis de crédito están prohibidos por el art. 54-C II, en cualquier oferta."
+        },
+        {
+          "en": "This list's reading: urgency calls aimed at elderly or vulnerable audiences run into art. 54-C IV.",
+          "pt": "Leitura desta lista: chamada de urgência dirigida a idoso ou público vulnerável esbarra no art. 54-C IV.",
+          "es": "Lectura de esta lista: los llamados de urgencia dirigidos a personas mayores o públicos vulnerables chocan con el art. 54-C IV."
+        }
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "seguros",
+      "name": {"en": "SUSEP: insurance", "pt": "SUSEP: seguros", "es": "SUSEP: seguros"},
+      "regulator": "SUSEP e CNSP",
+      "kind": "law",
+      "covers": {
+        "en": "Insurers, capitalization, open pension plans and intermediaries, under the conduct rules for the relationship with customers.",
+        "pt": "Seguradoras, capitalização, previdência aberta e intermediários, pelas regras de conduta no relacionamento com o cliente.",
+        "es": "Aseguradoras, capitalización, previsión abierta e intermediarios, según las reglas de conducta en la relación con el cliente."
+      },
+      "norms": [
+        {
+          "title": "Resolução CNSP 382/2020",
+          "url": "https://www2.susep.gov.br/safe/scripts/bnweb/bnmapi.exe?router=upload%2F21953",
+          "scope": {
+            "en": "conduct principles in the relationship with customers, of 4 March 2020, effective from 1 July 2020. The original text was read. Later amendments were not confirmed, and it is a conduct rule, not a specific advertising rule for brokers.",
+            "pt": "princípios de conduta no relacionamento com o cliente, de 04/03/2020, com vigência a partir de 01/07/2020. Foi lido o texto original. Alterações posteriores não foram confirmadas, e é norma de conduta, não norma específica de publicidade do corretor.",
+            "es": "principios de conducta en la relación con el cliente, del 04/03/2020, vigente desde el 01/07/2020. Se leyó el texto original. No se confirmaron modificaciones posteriores, y es una norma de conducta, no una norma específica de publicidad del corredor."
+          }
+        }
+      ],
+      "rules": {
+        "testimonials": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No specific rule.",
+            "pt": "Sem regra específica.",
+            "es": "Sin regla específica."
+          }
+        },
+        "before_after": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No specific rule.",
+            "pt": "Sem regra específica.",
+            "es": "Sin regla específica."
+          }
+        },
+        "prices": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "The resolution does not deal with prices, promotions or raffles. Other rules on capitalization and raffles were not checked.",
+            "pt": "A resolução não trata de preço, promoção ou sorteio. Outras normas sobre capitalização e sorteio não foram verificadas.",
+            "es": "La resolución no trata de precios, promociones o sorteos. Otras normas sobre capitalización y sorteos no se verificaron."
+          }
+        },
+        "guarantee": {
+          "status": "silent",
+          "ref": "Res. 382 art. 3º §1º V (leitura)",
+          "note": {
+            "en": "No literal ban. The duty of a clear offer that minimizes misunderstanding applies, and a misleading promise of coverage falls under the general ban on misleading advertising (CDC art. 37), as this list reads it.",
+            "pt": "Sem vedação literal. Vale o dever de oferta clara que minimize a má compreensão, e promessa de cobertura enganosa cai na vedação geral à publicidade enganosa (CDC art. 37), na leitura desta lista.",
+            "es": "Sin prohibición literal. Rige el deber de una oferta clara que minimice los malentendidos, y una promesa de cobertura engañosa cae en la prohibición general de la publicidad engañosa (CDC art. 37), según la lectura de esta lista."
+          }
+        },
+        "paid_ads": {
+          "status": "conditional",
+          "ref": "Res. 382 arts. 3º §1º V, 7º III e 9º",
+          "note": {
+            "en": "Offer, promotion and disclosure must be clear and adequate, with practices that minimize misunderstanding. Supervised entities keep consistent routines for advertising, and a mystery shopper can test promotion and disclosure, in person or remotely.",
+            "pt": "Oferta, promoção e divulgação devem ser claras e adequadas, com práticas que minimizem a má compreensão. Os entes mantêm rotinas consistentes de publicidade, e o cliente oculto pode testar a promoção e a divulgação, de forma presencial ou remota.",
+            "es": "La oferta, la promoción y la divulgación deben ser claras y adecuadas, con prácticas que minimicen los malentendidos. Las entidades mantienen rutinas coherentes de publicidad, y un cliente oculto puede probar la promoción y la divulgación, de forma presencial o remota."
+          }
+        },
+        "reviews": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No specific rule.",
+            "pt": "Sem regra específica.",
+            "es": "Sin regla específica."
+          }
+        },
+        "content": {
+          "status": "conditional",
+          "ref": "Res. 382 art. 3º §1º V e VI",
+          "note": {
+            "en": "Contract information must be clear, timely and appropriate, and disclosure clear and adequate.",
+            "pt": "A informação contratual deve ser clara, tempestiva e apropriada, e a divulgação clara e adequada.",
+            "es": "La información contractual debe ser clara, oportuna y apropiada, y la divulgación clara y adecuada."
+          }
+        },
+        "disclosures": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "The resolution imposes no warning or registration number in every piece. Whether the broker's SUSEP registration must appear in ads was not confirmed.",
+            "pt": "A resolução não impõe advertência nem número de registro em toda peça. Se o registro do corretor na SUSEP precisa aparecer no anúncio não foi confirmado.",
+            "es": "La resolución no impone advertencias ni número de registro en todas las piezas. No se confirmó si el registro del corredor en la SUSEP debe aparecer en los anuncios."
+          }
+        }
+      },
+      "seo_notes": [
+        {
+          "en": "Pages and ads of insurers and brokers must match what is actually sold, since a mystery shopper can test them remotely (Res. 382 arts. 3º §1º V and 9º).",
+          "pt": "Página e anúncio de seguradora e corretor precisam bater com o que é vendido, porque o cliente oculto pode testá-los remotamente (Res. 382 arts. 3º §1º V e 9º).",
+          "es": "Las páginas y anuncios de aseguradoras y corredores deben coincidir con lo que se vende, porque un cliente oculto puede probarlos de forma remota (Res. 382 arts. 3º §1º V y 9º)."
+        },
+        {
+          "en": "Responsibility for advertising stays with the entity even when outsourced (art. 3º §3º), which covers agencies, affiliates and comparison pages acting on its behalf.",
+          "pt": "A responsabilidade pela publicidade permanece com o ente mesmo quando terceirizada (art. 3º §3º), o que alcança agência, afiliado e página de comparação que divulguem em nome dele.",
+          "es": "La responsabilidad por la publicidad sigue siendo de la entidad aunque esté tercerizada (art. 3º §3º), lo que alcanza a agencias, afiliados y páginas de comparación que divulguen en su nombre."
+        }
+      ],
+      "checked": "2026-12-18",
+      "learn_more": "https://lucasferrazseo.com/segmentos/marketing-digital-para-corretores-de-seguros/"
+    },
+    {
+      "id": "planos-de-saude",
+      "name": {"en": "ANS: health plans", "pt": "ANS: planos de saúde", "es": "ANS: planes de salud"},
+      "regulator": "ANS",
+      "kind": "law",
+      "covers": {
+        "en": "Institutional advertising material of health plan operators.",
+        "pt": "Material publicitário institucional das operadoras de planos de saúde.",
+        "es": "Material publicitario institucional de las operadoras de planes de salud."
+      },
+      "norms": [
+        {
+          "title": "Resolução Normativa ANS 16/2002",
+          "url": "http://www.ans.gov.br/component/legislacao/?view=legislacao&task=TextoLei&format=raw&id=NTg5",
+          "scope": {
+            "en": "institutional advertising material of operators, of 5 November 2002 according to the ANS text (Portaria ANS 18/2023 lists 15 November 2002). No mark of repeal, listed as in force by Portaria ANS 18/2023. Status after October 2023 not confirmed.",
+            "pt": "material publicitário institucional das operadoras, de 05/11/2002 pelo texto da ANS (a Portaria ANS 18/2023 lista 15/11/2002). Sem marca de revogação, listada como vigente pela Portaria ANS 18/2023. Situação depois de outubro de 2023 não confirmada.",
+            "es": "material publicitario institucional de las operadoras, del 05/11/2002 según el texto de la ANS (la Portaria ANS 18/2023 indica el 15/11/2002). Sin marca de derogación, listada como vigente por la Portaria ANS 18/2023. Situación después de octubre de 2023 no confirmada."
+          }
+        },
+        {
+          "title": "Resolução Normativa ANS 124/2006, art. 29",
+          "url": "https://bvsms.saude.gov.br/bvs/saudelegis/ans/2006/res0124_30_03_2006.html",
+          "scope": {
+            "en": "penalties for infringements of health plan legislation, of 30 March 2006. Text with no mark of repeal; current status not confirmed.",
+            "pt": "penalidades por infrações à legislação dos planos de saúde, de 30/03/2006. Texto sem marca de revogação; vigência atual não confirmada.",
+            "es": "sanciones por infracciones a la legislación de planes de salud, del 30/03/2006. Texto sin marca de derogación; vigencia actual no confirmada."
+          }
+        }
+      ],
+      "rules": {
+        "testimonials": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No ANS rule read deals with testimonials.",
+            "pt": "Nenhuma norma da ANS lida trata de depoimento.",
+            "es": "Ninguna norma de la ANS leída trata de testimonios."
+          }
+        },
+        "before_after": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No rule.",
+            "pt": "Sem regra.",
+            "es": "Sin regla."
+          }
+        },
+        "prices": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "RN 16 does not deal with prices or promotions.",
+            "pt": "A RN 16 não trata de preço ou promoção.",
+            "es": "La RN 16 no trata de precios o promociones."
+          }
+        },
+        "guarantee": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No ANS rule read on promises of results. This list's reading: coverage cannot be promised beyond the contract, under the general ban on misleading advertising (CDC art. 37).",
+            "pt": "Nenhuma norma da ANS lida sobre promessa de resultado. Leitura desta lista: cobertura não pode ser prometida além do contrato, pela vedação geral à publicidade enganosa (CDC art. 37).",
+            "es": "Ninguna norma de la ANS leída sobre promesas de resultados. Lectura de esta lista: la cobertura no puede prometerse más allá del contrato, por la prohibición general de la publicidad engañosa (CDC art. 37)."
+          }
+        },
+        "paid_ads": {
+          "status": "conditional",
+          "ref": "RN 16 art. 1º e parágrafo único",
+          "note": {
+            "en": "The registration requirement covers institutional material such as direct mail, leaflets, printed ads, posters and panels. Digital media is not listed. This list's reading: the list is given as examples, so it may reach digital ads.",
+            "pt": "A exigência de registro vale para material institucional como mala direta, folheto, anúncio impresso, pôster e painel. Mídia digital não está listada. Leitura desta lista: a lista é exemplificativa, então pode alcançar anúncio digital.",
+            "es": "La exigencia de registro vale para material institucional como correo directo, folletos, anuncios impresos, pósteres y paneles. Los medios digitales no están listados. Lectura de esta lista: la lista es de ejemplos, así que puede alcanzar los anuncios digitales."
+          }
+        },
+        "reviews": {
+          "status": "silent",
+          "ref": "n/d",
+          "note": {
+            "en": "No rule.",
+            "pt": "Sem regra.",
+            "es": "Sin regla."
+          }
+        },
+        "content": {
+          "status": "conditional",
+          "ref": "RN 16 art. 2º",
+          "note": {
+            "en": "An operator with a website must include a link to the ANS website.",
+            "pt": "Operadora que tem página na internet deve incluir link para a página da ANS.",
+            "es": "La operadora que tiene sitio web debe incluir un enlace al sitio de la ANS."
+          }
+        },
+        "disclosures": {
+          "status": "required",
+          "ref": "RN 16 arts. 1º e 2º; RN 124 art. 29",
+          "note": {
+            "en": "Institutional advertising material carries the operator's ANS registration number in the model of the annex. Breaking the identification rules, including those on institutional advertising, is an infringement with warning and a fine of R$ 10,000.00 (RN 124 art. 29).",
+            "pt": "Material publicitário institucional traz o número de registro da operadora na ANS, no modelo do anexo. Descumprir as regras de identificação, inclusive as de material publicitário institucional, é infração com advertência e multa de R$ 10.000,00 (RN 124 art. 29).",
+            "es": "El material publicitario institucional lleva el número de registro de la operadora en la ANS, según el modelo del anexo. Incumplir las reglas de identificación, incluso las de material publicitario institucional, es una infracción con advertencia y multa de R$ 10.000,00 (RN 124 art. 29)."
+          }
+        }
+      },
+      "seo_notes": [
+        {
+          "en": "Put the ANS registration number in the site footer, on plan pages and in ads, and link to the ANS website (RN 16 arts. 1º and 2º).",
+          "pt": "Coloque o número de registro na ANS no rodapé do site, nas páginas de plano e nos anúncios, e inclua link para o site da ANS (RN 16 arts. 1º e 2º).",
+          "es": "Ponga el número de registro en la ANS en el pie del sitio, en las páginas de planes y en los anuncios, e incluya un enlace al sitio de la ANS (RN 16 arts. 1º y 2º)."
+        },
+        {
+          "en": "RN 16 is addressed to operators. Whether it extends to brokers and agencies that sell plans was not confirmed, so this list's reading is to apply it when the piece shows the operator's brand.",
+          "pt": "A RN 16 se dirige às operadoras. A extensão a corretoras e agências que vendem planos não foi confirmada, então a leitura desta lista é aplicá-la quando a peça mostra a marca da operadora.",
+          "es": "La RN 16 se dirige a las operadoras. Su extensión a corredoras y agencias que venden planes no se confirmó, así que la lectura de esta lista es aplicarla cuando la pieza muestra la marca de la operadora."
+        }
+      ],
+      "checked": "2026-12-18"
+    }
+  ],
+  "excluded": [
+    {
+      "name": "ANVISA, RDC 752/2022",
+      "reason": {
+        "en": "Former cosmetics labeling rule, still cited by guides. Repealed by RDC 907/2024, as Anvisa confirms in Voto 78/2026.",
+        "pt": "Antiga norma de rotulagem de cosméticos, ainda citada em guias. Revogada pela RDC 907/2024, como a Anvisa confirma no Voto 78/2026.",
+        "es": "Antigua norma de rotulado de cosméticos, todavía citada en guías. Derogada por la RDC 907/2024, como confirma la Anvisa en el Voto 78/2026."
+      }
+    },
+    {
+      "name": "ANVISA, RDC 24/2010",
+      "reason": {
+        "en": "Advertising of food high in sugar, saturated fat, trans fat and sodium. Its effective status is in conflict (court decisions in opposite directions and ADI 7.788 pending at the STF) and could not be confirmed in an official source.",
+        "pt": "Publicidade de alimentos com alto teor de açúcar, gordura saturada, gordura trans e sódio. A vigência efetiva é conflitante (decisões judiciais em sentidos opostos e ADI 7.788 pendente no STF) e não pôde ser confirmada em fonte oficial.",
+        "es": "Publicidad de alimentos con alto contenido de azúcar, grasa saturada, grasa trans y sodio. Su vigencia efectiva es conflictiva (decisiones judiciales en sentidos opuestos y la ADI 7.788 pendiente en el STF) y no pudo confirmarse en una fuente oficial."
+      }
+    },
+    {
+      "name": "ANVISA, RDC 46/2009",
+      "reason": {
+        "en": "Former rule on electronic smoking devices, repealed by RDC 855/2024 (art. 8º).",
+        "pt": "Antiga norma sobre dispositivos eletrônicos para fumar, revogada pela RDC 855/2024 (art. 8º).",
+        "es": "Antigua norma sobre dispositivos electrónicos para fumar, derogada por la RDC 855/2024 (art. 8º)."
+      }
+    },
+    {
+      "name": "ANVISA, RDC 751/2022 e IN 28/2018",
+      "reason": {
+        "en": "RDC 751/2022 (device labeling) and the list of authorized supplement claims in IN 28/2018 were not opened in an official source.",
+        "pt": "A RDC 751/2022 (rotulagem de dispositivos) e a lista de alegações autorizadas de suplementos da IN 28/2018 não foram abertas em fonte oficial.",
+        "es": "La RDC 751/2022 (rotulado de dispositivos) y la lista de afirmaciones autorizadas de suplementos de la IN 28/2018 no se abrieron en una fuente oficial."
+      }
+    },
+    {
+      "name": "Decreto 9.579/2018 (regulamento da NBCAL)",
+      "reason": {
+        "en": "Regulation of Lei 11.265/2006. The official page did not open, so its articles were not read.",
+        "pt": "Regulamento da Lei 11.265/2006. A página oficial não abriu, então os artigos não foram lidos.",
+        "es": "Reglamento de la Lei 11.265/2006. La página oficial no se abrió, así que sus artículos no se leyeron."
+      }
+    },
+    {
+      "name": "Lei 7.802/1989",
+      "reason": {
+        "en": "Former pesticide law, still cited by guides. Repealed by Lei 14.785/2023 (art. 65 I). Which articles of its regulation (Decreto 4.074/2002) remain was not confirmed.",
+        "pt": "Antiga lei dos agrotóxicos, ainda citada em guias. Revogada pela Lei 14.785/2023 (art. 65 I). Quais artigos do regulamento dela (Decreto 4.074/2002) subsistem não foi confirmado.",
+        "es": "Antigua ley de agrotóxicos, todavía citada en guías. Derogada por la Lei 14.785/2023 (art. 65 I). No se confirmó qué artículos de su reglamento (Decreto 4.074/2002) siguen vigentes."
+      }
+    },
+    {
+      "name": "Lei 14.790/2023, arts. 16 e 17",
+      "reason": {
+        "en": "Advertising rules for betting (warnings, age limit, ban on claims about winnings). Repealed by MP 1.394/2026 (art. 29 II). If the provisional measure loses effect, they may come back (this list's reading).",
+        "pt": "Regras de publicidade de apostas (advertência, vedação a menores, proibição de afirmação sobre ganhos). Revogadas pela MP 1.394/2026 (art. 29 II). Se a medida provisória perder a eficácia, podem voltar (leitura desta lista).",
+        "es": "Reglas de publicidad de apuestas (advertencias, límite de edad, prohibición de afirmaciones sobre ganancias). Derogadas por la MP 1.394/2026 (art. 29 II). Si la medida provisional pierde eficacia, pueden volver (lectura de esta lista)."
+      }
+    },
+    {
+      "name": "Portaria SPA/MF 1.231/2024 e Portaria Interministerial 73/2026",
+      "reason": {
+        "en": "Rules on betting advertising and responsible gambling. The official text did not open, and whether they still have effect after MP 1.394/2026 was not confirmed.",
+        "pt": "Regras sobre publicidade de apostas e jogo responsável. O texto oficial não abriu, e se ainda têm eficácia depois da MP 1.394/2026 não foi confirmado.",
+        "es": "Reglas sobre publicidad de apuestas y juego responsable. El texto oficial no se abrió, y no se confirmó si siguen teniendo eficacia después de la MP 1.394/2026."
+      }
+    },
+    {
+      "name": "CONAR, Anexo X e Guia de Influenciadores",
+      "reason": {
+        "en": "Annex X (betting), the influencer marketing guide and Annexes A, H, I, J and R were not read for this version. Only arts. 27 to 32 and Annexes P and Q were read.",
+        "pt": "O Anexo X (apostas), o guia de publicidade por influenciadores e os Anexos A, H, I, J e R não foram lidos nesta versão. Só os arts. 27 a 32 e os Anexos P e Q foram lidos.",
+        "es": "El Anexo X (apuestas), la guía de publicidad con influenciadores y los Anexos A, H, I, J y R no se leyeron en esta versión. Solo se leyeron los arts. 27 a 32 y los Anexos P y Q."
+      }
+    },
+    {
+      "name": "CVM, Instruções 400 e 476, Instrução 598 e Deliberação 633",
+      "reason": {
+        "en": "Former rules still cited by guides. Instructions 400 and 476 were repealed by Res. CVM 160, and Instruction 598 and Deliberation 633 by Res. CVM 20.",
+        "pt": "Normas antigas ainda citadas em guias. As Instruções 400 e 476 foram revogadas pela Res. CVM 160, e a Instrução 598 e a Deliberação 633 pela Res. CVM 20.",
+        "es": "Normas antiguas todavía citadas en guías. Las Instrucciones 400 y 476 fueron derogadas por la Res. CVM 160, y la Instrucción 598 y la Deliberación 633 por la Res. CVM 20."
+      }
+    },
+    {
+      "name": "CDC, art. 54-C inciso I (crédito gratuito)",
+      "reason": {
+        "en": "Guides say art. 54-C forbids advertising free credit or no interest, but inciso I was vetoed (Planalto, read on 2026-12-18). The claim remains subject to the general ban on misleading advertising (art. 37) and to the duty to inform the total effective cost (art. 54-B).",
+        "pt": "Guias dizem que o art. 54-C veda anunciar crédito gratuito ou sem juros, mas o inciso I foi vetado (Planalto, lido em 2026-12-18). A alegação continua sujeita à vedação geral à publicidade enganosa (art. 37) e ao dever de informar o custo efetivo total (art. 54-B).",
+        "es": "Las guías dicen que el art. 54-C prohíbe anunciar crédito gratuito o sin intereses, pero el inciso I fue vetado (Planalto, leído el 2026-12-18). La afirmación sigue sujeta a la prohibición general de la publicidad engañosa (art. 37) y al deber de informar el costo efectivo total (art. 54-B)."
+      }
+    },
+    {
+      "name": "CNSP, Resoluções 115/2004, 149/2006 e 179/2007",
+      "reason": {
+        "en": "Former insurance conduct rules, repealed by Res. CNSP 382/2020 (art. 16).",
+        "pt": "Antigas normas de conduta de seguros, revogadas pela Res. CNSP 382/2020 (art. 16).",
+        "es": "Antiguas normas de conducta de seguros, derogadas por la Res. CNSP 382/2020 (art. 16)."
+      }
+    },
+    {
+      "name": "ANS, RN 195/2009",
+      "reason": {
+        "en": "Cited by guides as an advertising rule, but it deals with classification and contracting of plans and has no occurrence of advertising in the text read.",
+        "pt": "Citada em guias como norma de publicidade, mas trata de classificação e contratação de planos e não tem nenhuma ocorrência de publicidade ou propaganda no texto lido.",
+        "es": "Citada en guías como norma de publicidad, pero trata de clasificación y contratación de planes y no tiene ninguna mención a publicidad en el texto leído."
+      }
+    },
+    {
+      "name": "ANS, RN 557/2022",
+      "reason": {
+        "en": "Cited by guides, but it was not found in an official source, so number, scope and status could not be confirmed.",
+        "pt": "Citada em guias, mas não foi localizada em fonte oficial, então número, escopo e vigência não puderam ser confirmados.",
+        "es": "Citada en guías, pero no se encontró en una fuente oficial, así que no pudieron confirmarse número, alcance y vigencia."
+      }
+    },
+    {
+      "name": "Conselhos profissionais",
+      "reason": {
+        "en": "Rules of professional councils (OAB, CFM, CFO and others) are in the sister repository publicidade-profissoes-regulamentadas.",
+        "pt": "As regras dos conselhos profissionais (OAB, CFM, CFO e outros) estão no repositório irmão publicidade-profissoes-regulamentadas.",
+        "es": "Las reglas de los consejos profesionales (OAB, CFM, CFO y otros) están en el repositorio hermano publicidade-profissoes-regulamentadas."
+      }
+    }
+  ]
+}

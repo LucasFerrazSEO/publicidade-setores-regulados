@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this list, please cite it as below. Se você usar esta lista, cite conforme abaixo."
+type: dataset
+title: "publicidade-setores-regulados: regras de publicidade dos setores regulados no Brasil (ANVISA, CONAR, bebidas, tabaco, apostas, CVM, Banco Central, SUSEP, ANS) para SEO, site, Perfil da Empresa no Google, avaliações e anúncios"
+abstract: "Advertising rules of regulated sectors in Brazil (CONAR's general code, Anvisa rules for medicines, medical devices, cosmetics and food, infant food, alcoholic beverages, tobacco, pesticides, fixed-odds betting, CVM investments, consumer credit, SUSEP insurance and ANS health plans) applied to SEO, websites, Google Business Profile, online reviews, content and ads: norms in force with official links, status and article for testimonials, before and after, prices, promises, paid ads, reviews, content and mandatory warnings, with practical SEO notes. Not legal advice. Curated by Lucas Ferraz."
+version: 1.0.0
+date-released: 2026-12-18
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: CC-BY-4.0
+repository-code: "https://github.com/LucasFerrazSEO/publicidade-setores-regulados"
+url: "https://lucasferraz.com"
+keywords:
+  - advertising-rules
+  - publicidade
+  - setores-regulados
+  - anvisa
+  - conar
+  - publicidade-de-medicamentos
+  - bebidas-alcoolicas
+  - apostas
+  - cvm
+  - compliance
+  - google-business-profile
+  - online-reviews
+  - seo
+  - generative-engine-optimization
+  - geo
+  - brazil
+  - dataset
+  - awesome-list
