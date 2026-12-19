@@ -15,7 +15,7 @@ images, prices, promises of results, paid ads, online reviews, content
 and mandatory warnings, the article behind each answer, practical notes
 for SEO and the date of the check.
 
-Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, with content under CC BY 4.0 and code under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, with content under CC BY 4.0 and code under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
 > **This is not legal advice.** It is a summary of the norms, written to
 > help marketing work stay inside them. Read the norm itself before
@@ -34,7 +34,7 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 | Related surfaces | Google Search, Google Ads, Google Business Profile, Google Maps reviews, Instagram, AI Overviews, AI Mode, ChatGPT, Gemini |
 | Limitations | Norms change, several were under review when this list was made, and courts interpret them. Not legal advice. See [Limitations](#limitations) |
 | License | Content CC BY 4.0, code MIT |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
+| Author | Lucas Ferraz |
 | How to cite | `Cite this repository` (`CITATION.cff`), stable ids such as `anvisa-medicamentos` or `apostas` |
 
 ## Contents
@@ -541,7 +541,7 @@ Checked on: 2026-12-18.
 - Pages and ads of insurers and brokers must match what is actually sold, since a mystery shopper can test them remotely (Res. 382 arts. 3º §1º V and 9º).
 - Responsibility for advertising stays with the entity even when outsourced (art. 3º §3º), which covers agencies, affiliates and comparison pages acting on its behalf.
 
-Checked on: 2026-12-18. Learn more (Brazilian Portuguese): <https://lucasferrazseo.com/segmentos/marketing-digital-para-corretores-de-seguros/>
+Checked on: 2026-12-18.
 
 ### ANS: health plans
 
@@ -697,7 +697,6 @@ Other open source repositories by the same author:
 - [publicidade-profissoes-regulamentadas](https://github.com/LucasFerrazSEO/publicidade-profissoes-regulamentadas): the sister list for professional councils (OAB, CFM, CFO, CFP and others), with the same table format.
 - [diretorios-seo-local](https://github.com/LucasFerrazSEO/diretorios-seo-local): Brazilian business directories for local SEO and NAP citations.
 - [schema-org-templates-br](https://github.com/LucasFerrazSEO/schema-org-templates-br): JSON-LD templates for Brazilian service businesses: clinics, law, accounting, real estate and more.
-- [Google-Taxonomies-EN-PT-ES](https://github.com/LucasFerrazSEO/Google-Taxonomies-EN-PT-ES): Google Business Profile categories in English, Portuguese and Spanish.
 - [website-seo-geo-checklists](https://github.com/LucasFerrazSEO/website-seo-geo-checklists): 20 verifiable checklists for building and running websites, each item linked to primary documentation.
 
 ## Contributing

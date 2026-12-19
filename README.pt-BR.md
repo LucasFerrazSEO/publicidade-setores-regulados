@@ -15,7 +15,7 @@ depoimentos, antes e depois, preço, promessa de resultado, anúncio pago,
 avaliações online, conteúdo e advertências obrigatórias, o artigo que
 sustenta cada resposta, notas práticas para SEO e a data da conferência.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, com conteúdo sob CC BY 4.0 e código sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, com conteúdo sob CC BY 4.0 e código sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 > **Isto não é consultoria jurídica.** É um resumo das normas, feito para
 > o trabalho de marketing ficar dentro delas. Leia a própria norma antes
@@ -34,7 +34,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Superfícies relacionadas | Busca do Google, Google Ads, Perfil da Empresa no Google, avaliações do Google Maps, Instagram, AI Overviews, AI Mode, ChatGPT, Gemini |
 | Limitações | Normas mudam, várias estavam em revisão quando esta lista foi feita, e os tribunais as interpretam. Não é consultoria jurídica. Veja [Limitações](#limitações) |
 | Licença | Conteúdo CC BY 4.0, código MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO com sede em Belo Horizonte, que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
+| Autor | Lucas Ferraz |
 | Como citar | `Cite this repository` (`CITATION.cff`), ids estáveis como `anvisa-medicamentos` ou `apostas` |
 
 ## Sumário
@@ -541,7 +541,7 @@ Conferido em: 2026-12-18.
 - Página e anúncio de seguradora e corretor precisam bater com o que é vendido, porque o cliente oculto pode testá-los remotamente (Res. 382 arts. 3º §1º V e 9º).
 - A responsabilidade pela publicidade permanece com o ente mesmo quando terceirizada (art. 3º §3º), o que alcança agência, afiliado e página de comparação que divulguem em nome dele.
 
-Conferido em: 2026-12-18. Saiba mais: <https://lucasferrazseo.com/segmentos/marketing-digital-para-corretores-de-seguros/>
+Conferido em: 2026-12-18.
 
 ### ANS: planos de saúde
 
@@ -698,7 +698,6 @@ Outros repositórios abertos do mesmo autor:
 - [publicidade-profissoes-regulamentadas](https://github.com/LucasFerrazSEO/publicidade-profissoes-regulamentadas): a lista irmã para os conselhos profissionais (OAB, CFM, CFO, CFP e outros), no mesmo formato de tabela.
 - [diretorios-seo-local](https://github.com/LucasFerrazSEO/diretorios-seo-local): diretórios brasileiros para SEO local e citações de NAP.
 - [schema-org-templates-br](https://github.com/LucasFerrazSEO/schema-org-templates-br): modelos de JSON-LD para empresas de serviço brasileiras: clínicas, advocacia, contabilidade, imobiliárias e mais.
-- [Google-Taxonomies-EN-PT-ES](https://github.com/LucasFerrazSEO/Google-Taxonomies-EN-PT-ES): categorias do Perfil da Empresa no Google em inglês, português e espanhol.
 - [website-seo-geo-checklists](https://github.com/LucasFerrazSEO/website-seo-geo-checklists): 20 checklists verificáveis para criar e manter sites, cada item com fonte primária.
 
 ## Como contribuir

@@ -16,7 +16,7 @@ precios, promesa de resultados, anuncios pagos, reseñas en línea,
 contenido y advertencias obligatorias, el artículo que respalda cada
 respuesta, notas prácticas de SEO y la fecha de la verificación.
 
-Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, con contenido bajo CC BY 4.0 y código bajo la licencia MIT. Para citarlo, use **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, con contenido bajo CC BY 4.0 y código bajo la licencia MIT. Para citarlo, use **Cite this repository** en GitHub (`CITATION.cff`).
 
 > **Esto no es asesoría jurídica.** Es un resumen de las normas, hecho
 > para que el trabajo de marketing se mantenga dentro de ellas. Lea la
@@ -35,7 +35,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Superficies relacionadas | Búsqueda de Google, Google Ads, Perfil de Empresa de Google, reseñas de Google Maps, Instagram, AI Overviews, AI Mode, ChatGPT, Gemini |
 | Limitaciones | Las normas cambian, varias estaban en revisión cuando se hizo esta lista, y los tribunales las interpretan. No es asesoría jurídica. Vea [Limitaciones](#limitaciones) |
 | Licencia | Contenido CC BY 4.0, código MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
+| Autor | Lucas Ferraz |
 | Cómo citar | `Cite this repository` (`CITATION.cff`), ids estables como `anvisa-medicamentos` o `apostas` |
 
 ## Contenido
@@ -546,7 +546,7 @@ Verificado el: 2026-12-18.
 - Las páginas y anuncios de aseguradoras y corredores deben coincidir con lo que se vende, porque un cliente oculto puede probarlos de forma remota (Res. 382 arts. 3º §1º V y 9º).
 - La responsabilidad por la publicidad sigue siendo de la entidad aunque esté tercerizada (art. 3º §3º), lo que alcanza a agencias, afiliados y páginas de comparación que divulguen en su nombre.
 
-Verificado el: 2026-12-18. Más información (en portugués de Brasil): <https://lucasferrazseo.com/segmentos/marketing-digital-para-corretores-de-seguros/>
+Verificado el: 2026-12-18.
 
 ### ANS: planes de salud
 
@@ -710,7 +710,6 @@ Otros repositorios abiertos del mismo autor:
 - [publicidade-profissoes-regulamentadas](https://github.com/LucasFerrazSEO/publicidade-profissoes-regulamentadas): la lista hermana para los consejos profesionales (OAB, CFM, CFO, CFP y otros), con el mismo formato de tabla.
 - [diretorios-seo-local](https://github.com/LucasFerrazSEO/diretorios-seo-local): directorios brasileños para SEO local y citas NAP.
 - [schema-org-templates-br](https://github.com/LucasFerrazSEO/schema-org-templates-br): plantillas de JSON-LD para empresas de servicios brasileñas: clínicas, derecho, contabilidad, inmobiliarias y más.
-- [Google-Taxonomies-EN-PT-ES](https://github.com/LucasFerrazSEO/Google-Taxonomies-EN-PT-ES): categorías del Perfil de Empresa de Google en inglés, portugués y español.
 - [website-seo-geo-checklists](https://github.com/LucasFerrazSEO/website-seo-geo-checklists): 20 checklists verificables para crear y mantener sitios web, cada ítem con fuente primaria.
 
 ## Cómo contribuir
